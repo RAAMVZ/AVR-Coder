@@ -1,9 +1,6 @@
 <div align="center">
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="docs/assets/avrcoder-logo-black.png" />
-  <img width="760" alt="AVR Coder" src="docs/assets/avrcoder-logo.png" />
-</picture>
+<img width="760" alt="AVR Coder" src="docs/assets/AVR_Coder_black_cropped.png" />
 
 ### Free portable offline IDE for Arduino AVR boards on Windows
 
