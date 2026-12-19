@@ -1,0 +1,44 @@
+{
+    "schema_version":  4,
+    "application":  "AVR Coder",
+    "status":  "passed",
+    "version":  "1.1.1",
+    "release_tag":  "v1.1.1",
+    "audit_session_utc":  "2026-12-19T23:33:53Z",
+    "audit_session_id":  "5097342c102344808de0c480bb0713f9",
+    "filename":  "avrcoder.exe",
+    "sha256":  "5d05d95a89a83204166c23fef76f2e8460dd8b4be7e7994194a6ad93c7bbbb3e",
+    "zip_filename":  "AVR-Coder-1.1.1.zip",
+    "zip_sha256":  "11ccd828e4d32cb68da5485afb02140dbc61903ea53ccecd798a7f483ebfe856",
+    "windows_authenticode":  {
+                                 "verified":  false,
+                                 "status":  "not_signed",
+                                 "signer":  null
+                             },
+    "updater_ed25519_verified":  true,
+    "scans":  {
+                  "microsoft_defender":  {
+                                             "exe":  {
+                                                         "filename":  "avrcoder.exe",
+                                                         "sha256":  "5d05d95a89a83204166c23fef76f2e8460dd8b4be7e7994194a6ad93c7bbbb3e",
+                                                         "status":  "passed",
+                                                         "scan_utc":  "2026-12-19T23:33:56Z",
+                                                         "scan_started_utc":  "2026-12-19T23:33:56Z",
+                                                         "engine_version":  "1.1.26110.10",
+                                                         "signature_version":  "1.467.78.0",
+                                                         "exit_code":  0
+                                                     },
+                                             "zip":  {
+                                                         "filename":  "AVR-Coder-1.1.1.zip",
+                                                         "sha256":  "11ccd828e4d32cb68da5485afb02140dbc61903ea53ccecd798a7f483ebfe856",
+                                                         "status":  "passed",
+                                                         "scan_utc":  "2026-12-19T23:33:58Z",
+                                                         "scan_started_utc":  "2026-12-19T23:33:57Z",
+                                                         "engine_version":  "1.1.26110.10",
+                                                         "signature_version":  "1.467.78.0",
+                                                         "exit_code":  0
+                                                     }
+                                         }
+              },
+    "github_release":  "https://github.com/RAAMVZ/AVR-Coder/releases/tag/v1.1.1"
+}
