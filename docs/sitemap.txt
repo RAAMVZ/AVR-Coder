@@ -1,0 +1,10 @@
+https://example.invalid/AVR-Coder/ru.html
+https://example.invalid/AVR-Coder/en.html
+https://example.invalid/AVR-Coder/docs-ru.html
+https://example.invalid/AVR-Coder/docs-en.html
+https://example.invalid/AVR-Coder/audit-ru.html
+https://example.invalid/AVR-Coder/audit-en.html
+https://example.invalid/AVR-Coder/security-ru.html
+https://example.invalid/AVR-Coder/security-en.html
+https://example.invalid/AVR-Coder/sigstore-ru.html
+https://example.invalid/AVR-Coder/sigstore-en.html

@@ -1,0 +1,5 @@
+User-agent: *
+Disallow:
+
+Sitemap: https://example.invalid/AVR-Coder/sitemap.xml
+Sitemap: https://example.invalid/AVR-Coder/sitemap.txt

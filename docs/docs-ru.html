@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+
+<html lang="ru"><head>
+<meta charset="utf-8"/>
+<meta name="robots" content="index,follow,max-image-preview:large"/><meta content="width=device-width,initial-scale=1" name="viewport"/>
+<title>AVR Coder — документация по Arduino AVR и Intel HEX</title>
+<meta name="description" content="Настройка AVR Coder, первый проект Arduino UNO, импорт Arduino IDE и PlatformIO, библиотеки, сборка Intel HEX и прошивка через AVRDUDE.">
+<link href="https://example.invalid/AVR-Coder/docs-ru.html" rel="canonical"/>
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="AVR Coder">
+<meta property="og:locale" content="ru_RU">
+<meta property="og:title" content="AVR Coder — документация по Arduino AVR и Intel HEX">
+<meta property="og:description" content="Настройка AVR Coder, первый проект Arduino UNO, импорт Arduino IDE и PlatformIO, библиотеки, сборка Intel HEX и прошивка через AVRDUDE.">
+<meta property="og:url" content="https://example.invalid/AVR-Coder/docs-ru.html">
+<meta property="og:image" content="https://example.invalid/AVR-Coder/assets/social-preview.png">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="AVR Coder — документация по Arduino AVR и Intel HEX">
+<meta name="twitter:description" content="Настройка AVR Coder, первый проект Arduino UNO, импорт Arduino IDE и PlatformIO, библиотеки, сборка Intel HEX и прошивка через AVRDUDE.">
+<meta name="twitter:image" content="https://example.invalid/AVR-Coder/assets/social-preview.png">
+<link href="https://example.invalid/AVR-Coder/docs-ru.html" hreflang="ru" rel="alternate"/>
+<link href="https://example.invalid/AVR-Coder/docs-en.html" hreflang="en" rel="alternate"/>
+<link href="https://example.invalid/AVR-Coder/docs-en.html" hreflang="x-default" rel="alternate"/>
+<link rel="icon" href="assets/favicon.ico?v=117-transparent" type="image/x-icon">
+<link href="style.css?v=brand-partners-1" rel="stylesheet"/>
+<script defer src="site-config.js?v=0.1.0"></script><script defer src="docs-version.js"></script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Главная", "item": "https://example.invalid/AVR-Coder/ru.html"}, {"@type": "ListItem", "position": 2, "name": "Документация", "item": "https://example.invalid/AVR-Coder/docs-ru.html"}]}</script>
+</head><body id="top">
+<div aria-hidden="true" class="ambient ambient-a"></div><div aria-hidden="true" class="ambient ambient-b"></div>
+<header class="site-header docs-header"><div class="container header-inner">
+<div aria-label="Другие проекты RAAMVZ" class="brand-partners" role="group"><a aria-label="ESP32 Coder" class="brand-partner" href="https://raamvz.github.io/ESP32-Coder/" target="_blank" rel="noopener noreferrer"><img alt="ESP32 Coder" decoding="async" height="538" src="assets/esp32coder-logo.png" width="1881"/></a><a aria-label="Pico Coder" class="brand-partner" href="https://raamvz.github.io/Pico-Coder/" target="_blank" rel="noopener noreferrer"><img alt="Pico Coder" decoding="async" height="538" src="assets/picocoder-logo-black.png" width="1881"/></a></div>
+<a aria-label="AVR Coder" aria-current="page" class="brand is-current" href="ru.html"><img alt="AVR Coder" class="brand-logo-full" height="538" src="assets/avrcoder-logo-black.png" width="1641"/></a>
+<nav aria-label="Навигация" class="main-nav docs-top-nav"><a href="ru.html">Главная</a><a href="#first-run">Начало</a><a href="#arduino">Arduino IDE</a><a href="#platformio">PlatformIO</a><a href="#hex-flash">Прошивка HEX</a></nav>
+<a class="nav-download" href="https://github.com/RAAMVZ/AVR-Coder/releases/latest">Скачать ↗</a>
+</div></header>
+<main class="docs-page"><section class="container docs-hero">
+<div class="docs-breadcrumb"><a href="ru.html">Главная</a><span>/</span><span>Документы</span></div>
+<div class="eyebrow">РУКОВОДСТВО / AVR CODER <span class="wver" data-doc-version>v0.1.0</span></div>
+<h1>Начните работать <em>без лишних настроек</em></h1>
+<p>Первый запуск, проекты Arduino AVR, импорт из Arduino IDE и PlatformIO, сборка Intel HEX и прошивка через AVRDUDE.</p>
+
+</section><div class="container docs-layout"><aside class="docs-sidebar"><div class="docs-sidebar-title">СОДЕРЖАНИЕ</div><a href="#install">01 · Установка</a><a href="#first-run">02 · Первый запуск</a><a href="#coder-project">03 · Проект Coder</a><a href="#arduino">04 · Импорт Arduino IDE</a><a href="#platformio">05 · Импорт PlatformIO</a><a href="#libraries-doc">06 · Импорт и очистка libs</a><a href="#build-upload">07 · Сборка и прошивка</a><a href="#hex-flash">08 · Прошивка HEX</a><a href="#troubleshooting">09 · Частые вопросы</a></aside><div class="docs-body">
+<section class="docs-section" id="install"><div class="docs-step">01 / ПЕРВЫЙ ЗАПУСК</div><h2>Установка — в отдельную папку</h2>
+<div class="docs-notice"><strong>Рекомендуем скачивать ZIP-архив с папкой <code>AVR Coder</code> внутри.</strong> На <a href="https://github.com/RAAMVZ/AVR-Coder/releases/latest">странице последнего релиза GitHub</a> выбирайте именно ZIP. Отдельный файл <code>.exe</code> в списке релиза предназначен для автоматического обновления. Не запускайте программу прямо из архива или временной папки: компоненты, кэш, настройки и проекты требуют постоянной папки с правом записи.</div>
+<ol><li>Откройте <a href="https://github.com/RAAMVZ/AVR-Coder/releases/latest">последний релиз AVR Coder</a> и скачайте <strong>ZIP-архив</strong>.</li><li>Создайте постоянный каталог для программ, например <code>C:\Dev\</code> (желательно без кириллицы и OneDrive).</li><li>Распакуйте из ZIP <strong>папку <code>AVR Coder</code> целиком</strong>. В результате получится <code>C:\Dev\AVR Coder\</code>.</li><li>Запускайте <code>avrcoder.exe</code> из этой папки. Сохраняйте каталог целиком при дальнейшей работе; отдельный EXE из GitHub Releases используйте только по назначению механизма автообновления.</li></ol>
+<pre class="docs-tree"><code>C:\Dev\AVR Coder\
+├── avrcoder.exe
+├── runtime\          (компоненты)
+├── Projects\
+│   └── MyProject1\
+│       ├── libs\
+│       ├── MyProject1.ino
+│       └── avrcoder.ini
+└── build_temp\       (возможна после сборки)</code></pre><p class="docs-muted">В обычном случае build_temp создаётся рядом с программой при сборке. Если путь содержит кириллицу или находится в OneDrive, Coder может перенести временную сборку в локальный каталог Windows.</p>
+<p class="docs-muted">Не рекомендуем <code>Program Files</code> без прав записи. Папка Projects создаётся программой автоматически.</p>
+<h3 id="shared-projects">Проекты в облаке или сети</h3>
+<p>В локальной программе откройте <strong>«Быстрый старт» → «Задать папку проектов»</strong>. Выберите штатную папку <code>Projects</code> в синхронизируемом каталоге или на сетевом ресурсе, например <code>\\ПК\AVR Coder\Projects</code>. Для проверки папки Coder читает расположенный рядом <code>avrcoder.exe</code>. Запускать удалённую копию программы не требуется.</p>
+<p>Для редактирования нужен доступ на запись. В облачном каталоге изменения между компьютерами переносит ваш клиент синхронизации, а сборка выполняется локально.</p>
+</section>
+<section class="docs-section" id="first-run"><div class="docs-step">02 / НАСТРОЙКА</div><h2>Выберите плату и установите компоненты</h2>
+<ol><li>Запустите AVR Coder и в меню <strong>«Плата, порт»</strong> выберите вашу модель. Для примеров ниже — <strong>Arduino UNO</strong>.</li><li>Откройте <strong>«Компоненты»</strong> и установите компоненты для выбранной платы: <strong>Arduino AVR Boards, AVR-GCC, avr-libc, AVRDUDE и Arduino Ctags</strong>.</li><li>При необходимости откройте <strong>«Библиотеки»</strong> и установите внешние библиотеки проекта.</li><li>Подключите плату USB-кабелем с передачей данных и выберите её COM-порт.</li></ol>
+<p class="docs-muted">AVR Coder работает без VPN: для локального редактирования, сборки и прошивки он не нужен. Первоначальная загрузка Arduino AVR Boards, инструментов и библиотек требует интернета; после установки можно работать оффлайн.</p></section>
+<section class="docs-section" id="coder-project"><div class="docs-step">03 / РОДНОЙ ФОРМАТ</div><h2>Готовый проект AVR Coder</h2>
+<p>Демонстрационный <strong>AVR_Demo_Blink</strong> — минимальный проект для Arduino UNO: скетч мигает встроенным светодиодом <code>LED_BUILTIN</code> с интервалом 500 мс. Архив содержит исходник <code>.ino</code>, конфигурацию <code>avrcoder.ini</code> и каталог <code>libs/</code> — это родной формат проекта Coder.</p>
+<pre class="docs-tree"><code>AVR_Demo_Blink/
+├── libs/                ← библиотеки проекта
+├── AVR_Demo_Blink.ino
+├── avrcoder.ini         ← настройки проекта
+└── build/               ← появится после сборки</code></pre>
+<p class="docs-muted">Coder создаёт папку проекта и каталог libs/, но не создаёт src/ и include/. Исходник и заголовки лежат в корне проекта; для скетчей поддерживается и рекурсивная компиляция <code>src/</code>.</p>
+<p>Вы можете <a href="#libraries-new">использовать автоматическую очистку библиотек</a> и в новом проекте: после успешной сборки Coder оставит в <code>libs/</code> используемые библиотеки и их зависимости.</p>
+<pre class="docs-code"><code>#include &lt;Arduino.h&gt;
+
+void setup() {
+  pinMode(LED_BUILTIN, OUTPUT);
+}
+
+void loop() {
+  digitalWrite(LED_BUILTIN, HIGH);
+  delay(500);
+  digitalWrite(LED_BUILTIN, LOW);
+  delay(500);
+}</code></pre>
+<ol><li><a download="" href="assets/AVR_Demo_Blink.zip">Скачайте проект AVR_Demo_Blink ↓</a>.</li><li>Распакуйте папку <code>AVR_Demo_Blink</code> в <code>C:\Dev\AVR Coder\Projects\</code> или другую постоянную папку проектов.</li><li>В Coder выберите <strong>«Открыть» → «Открыть проект»</strong> и откройте <code>AVR_Demo_Blink</code>.</li><li>Выберите плату <strong>Arduino UNO</strong> и нажмите <strong>«Проверить»</strong> или <strong>«Собрать»</strong>.</li></ol>
+<h3>Что выводит консоль при сборке</h3>
+<p>После успешной сборки в папке <code>build/</code> появятся файлы <code>AVR_Demo_Blink-uno.elf</code> и <code>AVR_Demo_Blink-uno.hex</code>. Пример вывода:</p>
+<pre class="docs-code"><code>AVR engine · Arduino UNO · atmega328p
+Library discovery: scanned (0 libraries)
+Linking ELF and exporting Intel HEX
+Flash: 924 / 32256 bytes
+RAM: 9 / 2048 bytes
+Build completed successfully.</code></pre>
+<p class="docs-muted">Для других плат выберите их профиль в меню «Плата» — <code>LED_BUILTIN</code> определён для каждой платы Arduino AVR. Пример проверен сборкой для Arduino UNO (ATmega328P).</p></section>
+<section class="docs-section" id="arduino"><div class="docs-step">04 / ИМПОРТ ИЗ ARDUINO IDE</div><h2>Как импортировать Arduino-скетч</h2>
+<p>AVR Coder импортирует <strong>папку проекта</strong> с главным файлом <code>.ino</code>, а не только содержимое открытого редактора.</p>
+<pre class="docs-tree"><code>Arduino_Blink_Serial/
+├── Arduino_Blink_Serial.ino
+└── BlinkConfig.h</code></pre>
+<pre class="docs-code"><code>#include &lt;Arduino.h&gt;
+#include "BlinkConfig.h"
+
+void setup() { Serial.begin(115200); pinMode(LED_PIN, OUTPUT); }
+void loop() { digitalWrite(LED_PIN, HIGH); delay(500); digitalWrite(LED_PIN, LOW); delay(500); }</code></pre>
+<ol><li><a download="" href="assets/Arduino_Import_Example.zip">Скачайте пример Arduino IDE ↓</a> и распакуйте его <strong>вне</strong> папки Coder Projects.</li><li>В программе нажмите <strong>«Открыть» → «Импорт проекта Arduino IDE»</strong>.</li><li>Выберите <strong>папку</strong> <code>Arduino_Blink_Serial</code> (в ней лежит <code>.ino</code>).</li><li>Укажите имя нового проекта и подтвердите импорт — он появится в <code>Projects/</code>.</li><li>Проверьте плату, библиотеки, затем нажмите <strong>«Проверить»</strong> или <strong>«Собрать»</strong>.</li></ol>
+<div class="docs-note">AVR Coder сохраняет расширение <code>.ino</code>, выполняет стандартную обработку скетчей Arduino и создаёт собственный <code>avrcoder.ini</code>. Оригинал из Arduino IDE остаётся на месте.</div><p>После импорта большого скетча удобно <a href="#libraries-doc">скопировать общие библиотеки Arduino IDE в <code>libs/</code> и после успешной сборки автоматически удалить лишние</a>. Аналогичная возможность есть и у новых проектов.</p></section>
+<section class="docs-section" id="platformio"><div class="docs-step">05 / ИМПОРТ ИЗ PLATFORMIO</div><h2>Как импортировать проект PlatformIO</h2>
+<p>Для импорта выберите <strong>корневую папку</strong> проекта, где находится <code>platformio.ini</code>. Не выбирайте отдельно <code>src/</code>.</p>
+<p>Структура ниже относится к исходному проекту PlatformIO, а не к проекту Coder:</p><pre class="docs-tree"><code>PlatformIO_Blink_Serial/
+├── platformio.ini
+├── src/
+│   └── main.cpp
+└── include/
+    └── BlinkConfig.h</code></pre><p>После импорта в Coder исходники main.cpp и BlinkConfig.h располагаются в корне новой папки проекта; также создаются avrcoder.ini и libs/.</p>
+<pre class="docs-code"><code>[env:uno]
+platform = atmelavr
+board = uno
+framework = arduino
+monitor_speed = 115200</code></pre>
+<ol><li><a download="" href="assets/PlatformIO_Import_Example.zip">Скачайте пример PlatformIO ↓</a> и распакуйте в отдельное место.</li><li>Выберите <strong>«Открыть» → «Импорт проекта PlatformIO»</strong>.</li><li>Укажите папку <code>PlatformIO_Blink_Serial</code> с <code>platformio.ini</code>.</li><li>Подтвердите имя проекта. Coder перенесёт исходники, настройки платы и сведения о зависимостях в собственный проект.</li><li>Проверьте выбранную плату и установленные библиотеки. Нажмите <strong>«Собрать»</strong>.</li></ol>
+<div class="docs-note"><code>platformio.ini</code> используется для чтения параметров, но в проект Coder не копируется. Вместо него создаётся <code>avrcoder.ini</code>. Импорт распознаёт распространённые платы Arduino AVR, а пользовательские <code>build_flags</code> выводятся в отчёте импорта. Локальные библиотеки из <code>lib/</code> и кэша <code>.pio/libdeps/</code> могут импортироваться в <code>libs/</code>; отсутствующие зависимости устанавливаются отдельно.</div></section>
+<section class="docs-section" id="libraries-doc"><div class="docs-step">06 / БИБЛИОТЕКИ И ЗАВИСИМОСТИ</div><h2>Импорт библиотек Arduino IDE в папку libs и автоматическая очистка</h2>
+<p>В AVR Coder библиотеки привязываются к <strong>конкретному проекту</strong>. Каждая внешняя библиотека хранится в своей подпапке <code>libs/</code>, рядом с исходниками и <code>avrcoder.ini</code>. Благодаря этому проект можно перенести на другой компьютер вместе с нужными библиотеками — их не придётся искать в общей папке Arduino IDE.</p>
+<div class="docs-notice"><strong>Особенно удобно при импорте больших Arduino-проектов.</strong> Можно сначала скопировать в <code>libs/</code> библиотеки из общей папки Arduino IDE, а после <strong>первой успешной компиляции</strong> AVR Coder сам удалит из проекта библиотеки, которые не используются в текущем коде и не требуются зависимостями. Такой же подход работает и с <strong>новыми проектами Coder</strong>.</div>
+<h3 id="libraries-import">1. Как импортировать библиотеки</h3>
+<ol>
+<li><strong>Откройте или создайте проект</strong> в AVR Coder. Для импортированного Arduino-скетча сначала завершите импорт папки с главным <code>.ino</code>.</li>
+<li>Откройте менеджер <strong>«Библиотеки»</strong> и выберите импорт из папки библиотек Arduino IDE. В диалоге укажите <strong>общую папку, содержащую подпапки библиотек</strong>, например <code>C:\Users\&lt;пользователь&gt;\Documents\Arduino\libraries</code>. Если ваша Arduino IDE использует другое расположение, выберите его.</li>
+<li>Подтвердите импорт и дождитесь копирования. Coder переносит библиотеки <strong>в папку текущего проекта <code>libs/</code></strong>, отображает ход копирования и не отсеивает их заранее по архитектуре AVR.</li>
+<li>Откройте дерево проекта и проверьте содержимое <code>libs/</code>. При обычном копировании исходные папки библиотек Arduino IDE сохраняются без изменений.</li>
+</ol>
+<pre class="docs-tree"><code>Projects/
+└── MyProject1/
+    ├── MyProject1.ino
+    ├── avrcoder.ini
+    └── libs/
+        ├── ArduinoJson/
+        ├── LiquidCrystal/
+        ├── Adafruit_GFX/
+        └── Some_Unused_Library/   ← пока тоже скопирована</code></pre>
+<p class="docs-muted">Можно также добавлять отдельные библиотеки через менеджер, устанавливать их из GitHub (в русской версии доступен и поиск через Trema) или копировать папки непосредственно в <code>libs/</code>. Библиотеки, уже входящие в Arduino AVR Boards, обычно отдельно копировать не нужно.</p>
+<h3 id="libraries-cleanup">2. Что происходит после первой успешной сборки</h3>
+<ol>
+<li>Выберите целевую плату и нажмите <strong>«Собрать»</strong> (или выполните полную <strong>«Проверить»</strong> с успешной компиляцией). Coder анализирует <code>#include</code> в исходниках, заголовки внешних библиотек и зависимости между библиотеками.</li>
+<li>Программа компилирует и компонует проект. <strong>Удаление запускается только после успешного завершения компиляции и компоновки</strong>, а для сборки — после создания Intel HEX и ELF. При ошибке или отмене библиотеки не удаляются.</li>
+<li>Coder оставляет библиотеки, которые использует проект, а также библиотеки, необходимые им как зависимости. Излишние распознанные папки библиотек удаляются <strong>из локального каталога проекта</strong> (<code>libs/</code>; очистка также поддерживает проектные <code>lib/</code> и <code>.pio/libdeps/</code>).</li>
+<li>В консоли появляется отчёт <code>LIBRARY CLEANUP REPORT AFTER SUCCESSFUL VERIFY/BUILD</code> с количеством проверенных, удалённых и сохранённых библиотек. При необходимости недостающую библиотеку можно снова импортировать или установить.</li>
+</ol>
+<pre class="docs-tree"><code>MyProject1/
+├── MyProject1.ino
+├── avrcoder.ini
+└── libs/
+    ├── ArduinoJson/
+    ├── LiquidCrystal/
+    └── Adafruit_GFX/       ← нужная зависимость сохранена</code></pre>
+<div class="docs-note"><strong>Важно:</strong> это <strong>очистка библиотек проекта</strong>, а не кнопка очистки кэша компилятора. Если библиотека нужна лишь для другой платы, будущего кода, внешнего скрипта или подключается нестандартно без обычного <code>#include</code>, автоматический анализ может не распознать её. Храните резервную копию таких библиотек вне <code>libs/</code> перед первой успешной сборкой. Из общей папки Arduino IDE при обычном импорте ничего не удаляется.</div>
+<h3 id="libraries-new">3. Тот же механизм для нового проекта</h3>
+<ol>
+<li>Создайте новый проект, например <code>MyProject2</code>: Coder создаст его папку и <code>libs/</code>.</li>
+<li>Добавьте необходимые или потенциально нужные библиотеки через <strong>«Библиотеки»</strong> либо скопируйте их из своего каталога.</li>
+<li>Напишите код с нужными <code>#include</code> и выполните первую успешную сборку.</li>
+<li>Просмотрите отчёт об очистке: останутся используемые библиотеки и их зависимости, лишние папки будут удалены.</li>
+</ol>
+<p>Если после этого добавите в проект новый модуль или <code>#include</code>, просто установите недостающую библиотеку в <code>libs/</code> и соберите снова. Это позволяет содержать проект компактным и не засорять его общим набором Arduino-библиотек.</p>
+</section>
+<section class="docs-section" id="build-upload"><div class="docs-step">07 / РАБОТА С ПЛАТОЙ</div><h2>Проверка, сборка, прошивка</h2>
+<div class="docs-action-grid"><div><strong>Проверить</strong><p>Проверка компиляции проекта без прошивки.</p></div><div><strong>Собрать</strong><p>Компиляция и сохранение Intel HEX и ELF в папке <code>build/</code>.</p></div><div><strong>Загрузить</strong><p>Сборка и запись прошивки в плату через AVRDUDE по выбранному COM-порту.</p></div></div>
+<p>Для прошивки готового Intel HEX используйте <strong>«Прошивка» → «Файл .hex»</strong>: выберите плату, файл и COM-порт. AVRDUDE записывает и проверяет прошивку; для плат с USB-загрузчиком Coder выполняет сброс на 1200 бод. Перед загрузкой монитор порта освобождает COM-порт.</p>
+<p>Для диагностики используйте <strong>«Монитор и плоттер»</strong>; скорость порта должна совпадать с <code>Serial.begin(...)</code>, в примерах — <code>115200</code>.</p>
+<p class="docs-muted">Для Arduino Nano откройте настройки платы (<kbd>F4</kbd>) и выберите нужный процессор, включая <strong>ATmega328P (Old Bootloader)</strong>.</p></section>
+<section class="docs-section" id="hex-flash"><div class="docs-step">08 / ПРОШИВКА HEX</div><h2>Прошивка готового Intel HEX</h2>
+<p>AVR Coder может прошить готовый файл <code>.hex</code> без исходного кода. Это удобно для готовых прошивок и собранных проектов из папки <code>build/</code>. HEX должен быть собран под микроконтроллер и загрузчик выбранной платы.</p>
+<ol>
+<li>Подключите плату по USB и выберите её профиль в меню <strong>«Плата»</strong> и COM-порт в меню <strong>«Порт»</strong>.</li>
+<li>Откройте переключатель прошивки и выберите <strong>«Файл .hex»</strong>.</li>
+<li>Укажите Intel HEX, например <code>Projects\AVR_Demo_Blink\build\AVR_Demo_Blink-uno.hex</code>.</li>
+<li>Проверьте настройки платы. Для Arduino Nano откройте настройки (<kbd>F4</kbd>) и выберите процессор, включая <strong>ATmega328P (Old Bootloader)</strong>.</li>
+<li>Нажмите <strong>«Загрузить»</strong>. AVRDUDE запишет прошивку и выполнит проверку; дождитесь сообщения об успешном завершении.</li>
+</ol>
+<div class="docs-notice"><strong>Платы с USB-загрузчиком</strong> (например, Leonardo и Micro): AVR Coder автоматически выполняет сброс на 1200 бод и ожидает появления порта загрузчика. Если порт занят монитором порта, Coder освобождает его перед прошивкой.</div>
+<p>Собрать собственный HEX из исходников можно кнопкой <strong>«Собрать»</strong> — файлы <code>.hex</code> и <code>.elf</code> появятся в папке <code>build/</code> проекта. <a download="" href="assets/AVR_Demo_Blink.zip">Скачать пример AVR_Demo_Blink ↓</a></p>
+</section>
+<section class="docs-section" id="troubleshooting"><div class="docs-step">09 / СОВЕТЫ</div><h2>Если что-то не получается</h2>
+<details><summary>Нет компонентов или toolchain</summary><p>Выберите нужную плату и откройте «Компоненты». Установите Arduino AVR Boards, AVR-GCC и AVRDUDE, затем повторите сборку.</p></details>
+<details><summary>Импорт не видит .ino или platformio.ini</summary><p>Выбирайте корневую папку: для Arduino — каталог с главным .ino, для PlatformIO — каталог с platformio.ini.</p></details>
+<details><summary>Нет COM-порта</summary><p>Проверьте USB-кабель, драйвер USB-UART (например, CH340 или FTDI для плат Nano) и не занят ли порт другим монитором. После подключения обновите список портов.</p></details>
+<details><summary>Плата не прошивается или прошивка не запускается</summary><p>Убедитесь, что выбрана правильная плата, а для Nano указан подходящий процессор, включая ATmega328P (Old Bootloader). Проверьте, что HEX собран под этот микроконтроллер.</p></details>
+<details><summary>Не сохраняются проекты или кэш</summary><p>Убедитесь, что программа распакована и запущена из отдельной папки, доступной для записи, а не из ZIP или временной папки.</p></details>
+</section></div></div></main><footer class="site-footer"><div class="container footer-inner"><a class="footer-brand" href="ru.html"><img alt="AVR Coder" class="footer-brand-logo" height="512" src="assets/avrcoder-icon.png?v=117-cutout" width="512"/></a><div class="footer-copy"><p>AVR Coder — сфокусированная среда разработки для Arduino AVR</p><p class="docs-footer-meta">Документация · AVR Coder <span class="wver" data-doc-version>v0.1.0</span></p></div><div class="footer-links"><a href="ru.html">Главная</a><a href="#top">Наверх ↑</a></div></div></footer>
+<span id="site-total-visits" class="site-total-visits" data-counter-locale="ru" aria-label="Всего посещений сайта"></span>
+<script defer src="visit-counter.js?v=lang24h2"></script>
+</body></html>
