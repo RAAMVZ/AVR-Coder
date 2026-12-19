@@ -12,7 +12,7 @@
     const s=String(v||'').trim();
     return validVersion.test(s)?(s.startsWith('v')?s:'v'+s):null;
   };
-  const fallback=normalized(settings.publishedVersion)||'v0.1.0';
+  const fallback=normalized(settings.publishedVersion)||'v1.1.0';
   const render=version=>nodes.forEach(el=>{el.textContent=version;});
   render(fallback);
 
