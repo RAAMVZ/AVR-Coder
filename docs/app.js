@@ -23,7 +23,7 @@
     open:'Open latest release on GitHub ↗',
     size:'ZIP size',date:'Published',nozip:'No ZIP asset was found in this release — check its GitHub files.'
   };
-  const fallbackVersion=/^v?\d+\.\d+\.\d+(?:[-+][\w.-]+)?$/.test(String(config.publishedVersion||'')) ? (String(config.publishedVersion).startsWith('v')?String(config.publishedVersion):'v'+String(config.publishedVersion)) : 'v0.1.0';
+  const fallbackVersion=/^v?\d+\.\d+\.\d+(?:[-+][\w.-]+)?$/.test(String(config.publishedVersion||'')) ? (String(config.publishedVersion).startsWith('v')?String(config.publishedVersion):'v'+String(config.publishedVersion)) : 'v1.1.0';
   const root=match ? `https://github.com/${match[1]}/${match[2]}` : 'https://github.com/RAAMVZ/AVR-Coder';
   const latestUrl=`${root}/releases/latest`;
   const releasesUrl=`${root}/releases`;
