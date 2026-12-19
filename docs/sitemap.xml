@@ -1,65 +1,65 @@
 <?xml version='1.0' encoding='utf-8'?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
   <url>
-    <loc>https://example.invalid/AVR-Coder/ru.html</loc>
+    <loc>https://raamvz.github.io/AVR-Coder/ru.html</loc>
     <lastmod>2026-11-13</lastmod>
-    <xhtml:link rel="alternate" hreflang="ru" href="https://example.invalid/AVR-Coder/ru.html" />
-    <xhtml:link rel="alternate" hreflang="en" href="https://example.invalid/AVR-Coder/en.html" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://example.invalid/AVR-Coder/" />
+    <xhtml:link rel="alternate" hreflang="ru" href="https://raamvz.github.io/AVR-Coder/ru.html" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://raamvz.github.io/AVR-Coder/en.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://raamvz.github.io/AVR-Coder/" />
   </url>
   <url>
-    <loc>https://example.invalid/AVR-Coder/en.html</loc>
+    <loc>https://raamvz.github.io/AVR-Coder/en.html</loc>
     <lastmod>2026-11-13</lastmod>
-    <xhtml:link rel="alternate" hreflang="ru" href="https://example.invalid/AVR-Coder/ru.html" />
-    <xhtml:link rel="alternate" hreflang="en" href="https://example.invalid/AVR-Coder/en.html" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://example.invalid/AVR-Coder/" />
+    <xhtml:link rel="alternate" hreflang="ru" href="https://raamvz.github.io/AVR-Coder/ru.html" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://raamvz.github.io/AVR-Coder/en.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://raamvz.github.io/AVR-Coder/" />
   </url>
   <url>
-    <loc>https://example.invalid/AVR-Coder/docs-ru.html</loc>
+    <loc>https://raamvz.github.io/AVR-Coder/docs-ru.html</loc>
     <lastmod>2026-12-14</lastmod>
-    <xhtml:link rel="alternate" hreflang="ru" href="https://example.invalid/AVR-Coder/docs-ru.html" />
-    <xhtml:link rel="alternate" hreflang="en" href="https://example.invalid/AVR-Coder/docs-en.html" />
+    <xhtml:link rel="alternate" hreflang="ru" href="https://raamvz.github.io/AVR-Coder/docs-ru.html" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://raamvz.github.io/AVR-Coder/docs-en.html" />
   </url>
   <url>
-    <loc>https://example.invalid/AVR-Coder/docs-en.html</loc>
+    <loc>https://raamvz.github.io/AVR-Coder/docs-en.html</loc>
     <lastmod>2026-12-14</lastmod>
-    <xhtml:link rel="alternate" hreflang="ru" href="https://example.invalid/AVR-Coder/docs-ru.html" />
-    <xhtml:link rel="alternate" hreflang="en" href="https://example.invalid/AVR-Coder/docs-en.html" />
+    <xhtml:link rel="alternate" hreflang="ru" href="https://raamvz.github.io/AVR-Coder/docs-ru.html" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://raamvz.github.io/AVR-Coder/docs-en.html" />
   </url>
   <url>
-    <loc>https://example.invalid/AVR-Coder/audit-ru.html</loc>
+    <loc>https://raamvz.github.io/AVR-Coder/audit-ru.html</loc>
     <lastmod>2026-11-13</lastmod>
-    <xhtml:link rel="alternate" hreflang="ru" href="https://example.invalid/AVR-Coder/audit-ru.html" />
-    <xhtml:link rel="alternate" hreflang="en" href="https://example.invalid/AVR-Coder/audit-en.html" />
+    <xhtml:link rel="alternate" hreflang="ru" href="https://raamvz.github.io/AVR-Coder/audit-ru.html" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://raamvz.github.io/AVR-Coder/audit-en.html" />
   </url>
   <url>
-    <loc>https://example.invalid/AVR-Coder/audit-en.html</loc>
+    <loc>https://raamvz.github.io/AVR-Coder/audit-en.html</loc>
     <lastmod>2026-11-13</lastmod>
-    <xhtml:link rel="alternate" hreflang="ru" href="https://example.invalid/AVR-Coder/audit-ru.html" />
-    <xhtml:link rel="alternate" hreflang="en" href="https://example.invalid/AVR-Coder/audit-en.html" />
+    <xhtml:link rel="alternate" hreflang="ru" href="https://raamvz.github.io/AVR-Coder/audit-ru.html" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://raamvz.github.io/AVR-Coder/audit-en.html" />
   </url>
   <url>
-    <loc>https://example.invalid/AVR-Coder/security-ru.html</loc>
+    <loc>https://raamvz.github.io/AVR-Coder/security-ru.html</loc>
     <lastmod>2026-11-13</lastmod>
-    <xhtml:link rel="alternate" hreflang="ru" href="https://example.invalid/AVR-Coder/security-ru.html" />
-    <xhtml:link rel="alternate" hreflang="en" href="https://example.invalid/AVR-Coder/security-en.html" />
+    <xhtml:link rel="alternate" hreflang="ru" href="https://raamvz.github.io/AVR-Coder/security-ru.html" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://raamvz.github.io/AVR-Coder/security-en.html" />
   </url>
   <url>
-    <loc>https://example.invalid/AVR-Coder/security-en.html</loc>
+    <loc>https://raamvz.github.io/AVR-Coder/security-en.html</loc>
     <lastmod>2026-11-13</lastmod>
-    <xhtml:link rel="alternate" hreflang="ru" href="https://example.invalid/AVR-Coder/security-ru.html" />
-    <xhtml:link rel="alternate" hreflang="en" href="https://example.invalid/AVR-Coder/security-en.html" />
+    <xhtml:link rel="alternate" hreflang="ru" href="https://raamvz.github.io/AVR-Coder/security-ru.html" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://raamvz.github.io/AVR-Coder/security-en.html" />
   </url>
   <url>
-    <loc>https://example.invalid/AVR-Coder/sigstore-ru.html</loc>
+    <loc>https://raamvz.github.io/AVR-Coder/sigstore-ru.html</loc>
     <lastmod>2026-11-13</lastmod>
-    <xhtml:link rel="alternate" hreflang="ru" href="https://example.invalid/AVR-Coder/sigstore-ru.html" />
-    <xhtml:link rel="alternate" hreflang="en" href="https://example.invalid/AVR-Coder/sigstore-en.html" />
+    <xhtml:link rel="alternate" hreflang="ru" href="https://raamvz.github.io/AVR-Coder/sigstore-ru.html" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://raamvz.github.io/AVR-Coder/sigstore-en.html" />
   </url>
   <url>
-    <loc>https://example.invalid/AVR-Coder/sigstore-en.html</loc>
+    <loc>https://raamvz.github.io/AVR-Coder/sigstore-en.html</loc>
     <lastmod>2026-11-13</lastmod>
-    <xhtml:link rel="alternate" hreflang="ru" href="https://example.invalid/AVR-Coder/sigstore-ru.html" />
-    <xhtml:link rel="alternate" hreflang="en" href="https://example.invalid/AVR-Coder/sigstore-en.html" />
+    <xhtml:link rel="alternate" hreflang="ru" href="https://raamvz.github.io/AVR-Coder/sigstore-ru.html" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://raamvz.github.io/AVR-Coder/sigstore-en.html" />
   </url>
 </urlset>

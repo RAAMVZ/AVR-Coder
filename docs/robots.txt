@@ -1,5 +1,5 @@
 User-agent: *
 Disallow:
 
-Sitemap: https://example.invalid/AVR-Coder/sitemap.xml
-Sitemap: https://example.invalid/AVR-Coder/sitemap.txt
+Sitemap: https://raamvz.github.io/AVR-Coder/sitemap.xml
+Sitemap: https://raamvz.github.io/AVR-Coder/sitemap.txt
