@@ -22,7 +22,7 @@
 <link href="https://raamvz.github.io/AVR-Coder/docs-en.html" hreflang="x-default" rel="alternate"/>
 <link rel="icon" href="assets/favicon.ico?v=117-transparent" type="image/x-icon">
 <link href="style.css?v=brand-partners-2" rel="stylesheet"/>
-<script defer src="site-config.js?v=v1.1.1"></script><script defer src="docs-version.js"></script><script defer src="download-zip.js"></script>
+<script defer src="site-config.js?v=v1.1.2"></script><script defer src="docs-version.js"></script><script defer src="download-zip.js"></script>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Главная", "item": "https://raamvz.github.io/AVR-Coder/ru.html"}, {"@type": "ListItem", "position": 2, "name": "Документация", "item": "https://raamvz.github.io/AVR-Coder/docs-ru.html"}]}</script>
 </head><body id="top">
 <div aria-hidden="true" class="ambient ambient-a"></div><div aria-hidden="true" class="ambient ambient-b"></div>
@@ -60,13 +60,13 @@
 <ol><li>Запустите AVR Coder и в меню <strong>«Плата, порт»</strong> выберите вашу модель. Для примеров ниже — <strong>Arduino UNO</strong>.</li><li>Откройте <strong>«Компоненты»</strong> и установите компоненты для выбранной платы: <strong>Arduino AVR Boards, AVR-GCC, avr-libc, AVRDUDE и Arduino Ctags</strong>.</li><li>При необходимости откройте <strong>«Библиотеки»</strong> и установите внешние библиотеки проекта.</li><li>Подключите плату USB-кабелем с передачей данных и выберите её COM-порт.</li></ol>
 <p class="docs-muted">AVR Coder работает без VPN: для локального редактирования, сборки и прошивки он не нужен. Первоначальная загрузка Arduino AVR Boards, инструментов и библиотек требует интернета; после установки можно работать оффлайн.</p></section>
 <section class="docs-section" id="coder-project"><div class="docs-step">03 / РОДНОЙ ФОРМАТ</div><h2>Готовый проект AVR Coder</h2>
-<p>Демонстрационный <strong>AVR_Demo_Blink</strong> — минимальный проект для Arduino UNO: скетч мигает встроенным светодиодом <code>LED_BUILTIN</code> с интервалом 500 мс. Архив содержит исходник <code>.ino</code>, конфигурацию <code>avrcoder.ini</code> и каталог <code>\libs</code> — это родной формат проекта Coder.</p>
+<p>Демонстрационный <strong>AVR_Demo_Blink</strong> — минимальный проект для Arduino UNO: скетч мигает встроенным светодиодом <code>LED_BUILTIN</code> с интервалом 500 мс. Архив содержит исходник <code>.cpp</code>, конфигурацию <code>avrcoder.ini</code> и каталог <code>\libs</code> — это родной формат проекта Coder. Новые проекты, создаваемые программой, также используют расширение <code>.cpp</code>.</p>
 <pre class="docs-tree"><code>\AVR_Demo_Blink
 ├── \libs                ← библиотеки проекта
-├── AVR_Demo_Blink.ino
+├── AVR_Demo_Blink.cpp
 ├── avrcoder.ini         ← настройки проекта
 └── \build               ← появится после сборки</code></pre>
-<p class="docs-muted">Coder создаёт папку проекта и каталог \libs, но не создаёт \src и \include. Исходник и заголовки лежат в корне проекта; для скетчей поддерживается и рекурсивная компиляция <code>\src</code>.</p>
+<p class="docs-muted">При создании нового проекта Coder создаёт папку проекта, главный исходник <code>main.cpp</code> и каталог \libs, но не создаёт \src и \include. Исходник и заголовки лежат в корне проекта; для скетчей поддерживается и рекурсивная компиляция <code>\src</code>.</p>
 <p>Вы можете <a href="#libraries-new">использовать автоматическую очистку библиотек</a> и в новом проекте: после успешной сборки Coder оставит в <code>\libs</code> используемые библиотеки и их зависимости.</p>
 <pre class="docs-code"><code>#include &lt;Arduino.h&gt;
 
@@ -101,7 +101,7 @@ Build completed successfully.</code></pre>
 void setup() { Serial.begin(115200); pinMode(LED_PIN, OUTPUT); }
 void loop() { digitalWrite(LED_PIN, HIGH); delay(500); digitalWrite(LED_PIN, LOW); delay(500); }</code></pre>
 <ol><li><a download="" href="assets/Arduino_Import_Example.zip">Скачайте пример Arduino IDE ↓</a> и распакуйте его <strong>вне</strong> папки Coder Projects.</li><li>В программе нажмите <strong>«Открыть» → «Импорт проекта Arduino IDE»</strong>.</li><li>Выберите <strong>папку</strong> <code>Arduino_Blink_Serial</code> (в ней лежит <code>.ino</code>).</li><li>Укажите имя нового проекта и подтвердите импорт — он появится в <code>\Projects</code>.</li><li>Проверьте плату, библиотеки, затем нажмите <strong>«Проверить»</strong> или <strong>«Собрать»</strong>.</li></ol>
-<div class="docs-note">AVR Coder сохраняет расширение <code>.ino</code>, выполняет стандартную обработку скетчей Arduino и создаёт собственный <code>avrcoder.ini</code>. Оригинал из Arduino IDE остаётся на месте.</div><p>После импорта большого скетча удобно <a href="#libraries-doc">скопировать общие библиотеки Arduino IDE в <code>\libs</code> и после успешной сборки программа автоматически удалит лишние</a>.</p></section>
+<div class="docs-note">Импортированный скетч Arduino сохраняет расширение <code>.ino</code>, проходит стандартную обработку скетчей Arduino, а в проекте создаётся собственный <code>avrcoder.ini</code>. Оригинал из Arduino IDE остаётся на месте. Новые проекты, создаваемые в AVR Coder, используют <code>.cpp</code>.</div><p>После импорта большого скетча удобно <a href="#libraries-doc">скопировать общие библиотеки Arduino IDE в <code>\libs</code> и после успешной сборки программа автоматически удалит лишние</a>.</p></section>
 <section class="docs-section" id="platformio"><div class="docs-step">05 / ИМПОРТ ИЗ PLATFORMIO</div><h2>Как импортировать проект PlatformIO</h2>
 <p>Для импорта выберите <strong>корневую папку</strong> проекта, где находится <code>platformio.ini</code>. Не выбирайте отдельно <code>\src</code>.</p>
 <p>Структура ниже относится к исходному проекту PlatformIO, а не к проекту Coder:</p><pre class="docs-tree"><code>\PlatformIO_Blink_Serial
@@ -154,7 +154,7 @@ monitor_speed = 115200</code></pre>
 <div class="docs-note"><strong>Важно:</strong> это <strong>очистка библиотек проекта</strong>, а не кнопка очистки кэша компилятора. Если библиотека нужна лишь для другой платы, будущего кода, внешнего скрипта или подключается нестандартно без обычного <code>#include</code>, автоматический анализ может не распознать её. Храните резервную копию таких библиотек вне <code>\libs</code> перед первой успешной сборкой. Из общей папки Arduino IDE при обычном импорте ничего не удаляется.</div>
 <h3 id="libraries-new">3. Тот же механизм для нового проекта</h3>
 <ol>
-<li>Создайте новый проект, например <code>MyProject2</code>: Coder создаст его папку и <code>\libs</code>.</li>
+<li>Создайте новый проект, например <code>MyProject2</code>: Coder создаст его папку, <code>main.cpp</code> и <code>\libs</code>.</li>
 <li>Добавьте необходимые или потенциально нужные библиотеки через <strong>«Библиотеки»</strong> либо скопируйте их из своего каталога.</li>
 <li>Напишите код с нужными <code>#include</code> и выполните первую успешную сборку.</li>
 <li>Просмотрите отчёт об очистке: останутся используемые библиотеки и их зависимости, лишние папки будут удалены.</li>
