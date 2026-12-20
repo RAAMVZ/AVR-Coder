@@ -22,7 +22,7 @@
 <link href="https://raamvz.github.io/AVR-Coder/docs-en.html" hreflang="x-default" rel="alternate"/>
 <link rel="icon" href="assets/favicon.ico?v=117-transparent" type="image/x-icon">
 <link href="style.css?v=brand-partners-2" rel="stylesheet"/>
-<script defer src="site-config.js?v=v1.1.1"></script><script defer src="docs-version.js"></script><script defer src="download-zip.js"></script>
+<script defer src="site-config.js?v=v1.1.2"></script><script defer src="docs-version.js"></script><script defer src="download-zip.js"></script>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://raamvz.github.io/AVR-Coder/en.html"}, {"@type": "ListItem", "position": 2, "name": "Documentation", "item": "https://raamvz.github.io/AVR-Coder/docs-en.html"}]}</script>
 </head><body id="top">
 <div aria-hidden="true" class="ambient ambient-a"></div><div aria-hidden="true" class="ambient ambient-b"></div>
@@ -60,13 +60,13 @@
 <ol><li>Launch AVR Coder and choose your board from <strong>Board / Port</strong>. Use <strong>Arduino UNO</strong> for the examples.</li><li>Open <strong>Components</strong> and install the required components for the selected board: <strong>Arduino AVR Boards, AVR-GCC, avr-libc, AVRDUDE and Arduino Ctags</strong>.</li><li>If required, open <strong>Libraries</strong> and install any missing external dependencies.</li><li>Connect your board using a data-capable USB cable and select its COM port.</li></ol>
 <p class="docs-muted">An internet connection is needed for the initial download of Arduino AVR Boards, tools and libraries. Once installed, local editing, compilation and flashing can work offline.</p></section>
 <section class="docs-section" id="coder-project"><div class="docs-step">03 / NATIVE PROJECT</div><h2>Open a native AVR Coder example</h2>
-<p><strong>AVR_Demo_Blink</strong> is a minimal Arduino UNO project: the sketch blinks the built-in LED (<code>LED_BUILTIN</code>) every 500 ms. The archive contains the <code>.ino</code> source, the <code>avrcoder.ini</code> configuration and the <code>\libs</code> folder, which makes it a native Coder project.</p>
+<p><strong>AVR_Demo_Blink</strong> is a minimal Arduino UNO project: the sketch blinks the built-in LED (<code>LED_BUILTIN</code>) every 500 ms. The archive contains the <code>.cpp</code> source, the <code>avrcoder.ini</code> configuration and the <code>\libs</code> folder, which makes it a native Coder project. New projects created by the app also use the <code>.cpp</code> extension.</p>
 <pre class="docs-tree"><code>\AVR_Demo_Blink
 ├── \libs                ← project-local libraries
-├── AVR_Demo_Blink.ino
+├── AVR_Demo_Blink.cpp
 ├── avrcoder.ini         ← project configuration
 └── \build               ← created by the first build</code></pre>
-<p class="docs-muted">Coder creates the project folder and \libs, but not \src or \include. The source and header files sit directly in the project root; recursive compilation of <code>\src</code> is supported for sketches.</p>
+<p class="docs-muted">When you create a new project, Coder creates the project folder, the main <code>main.cpp</code> source and \libs, but not \src or \include. The source and header files sit directly in the project root; recursive compilation of <code>\src</code> is supported for sketches.</p>
 <p>New projects can use the same <a href="#libraries-new">automatic library cleanup</a>: after a successful build, Coder keeps the used libraries and their dependencies in <code>\libs</code>.</p>
 <pre class="docs-code"><code>#include &lt;Arduino.h&gt;
 
@@ -101,7 +101,7 @@ Build completed successfully.</code></pre>
 void setup() { Serial.begin(115200); pinMode(LED_PIN, OUTPUT); }
 void loop() { digitalWrite(LED_PIN, HIGH); delay(500); digitalWrite(LED_PIN, LOW); delay(500); }</code></pre>
 <ol><li><a download="" href="assets/Arduino_Import_Example.zip">Download the Arduino import example ↓</a> and extract it <strong>outside</strong> Coder's Projects directory.</li><li>Choose <strong>Open → Import Arduino IDE project</strong>.</li><li>Select the <code>Arduino_Blink_Serial</code> <strong>folder</strong> containing the .ino file.</li><li>Set a new project name and confirm. The imported project appears under <code>\Projects</code>.</li><li>Confirm the board and dependencies, then choose <strong>Check</strong> or <strong>Build</strong>.</li></ol>
-<div class="docs-note">Coder keeps the <code>.ino</code> extension, applies standard Arduino sketch preprocessing and creates a native <code>avrcoder.ini</code>. Your Arduino IDE original is left unchanged.</div><p>For larger Arduino sketches, you can <a href="#libraries-doc">copy the shared Arduino libraries into <code>\libs</code> and automatically prune unused libraries after a successful build</a>.</p></section>
+<div class="docs-note">An imported Arduino sketch keeps the <code>.ino</code> extension and standard Arduino sketch preprocessing; a native <code>avrcoder.ini</code> is created for the project. Your Arduino IDE original is left unchanged. New projects created in AVR Coder use <code>.cpp</code>.</div><p>For larger Arduino sketches, you can <a href="#libraries-doc">copy the shared Arduino libraries into <code>\libs</code> and automatically prune unused libraries after a successful build</a>.</p></section>
 <section class="docs-section" id="platformio"><div class="docs-step">05 / PLATFORMIO IMPORT</div><h2>Import a PlatformIO project</h2>
 <p>Select the <strong>root project folder</strong> containing <code>platformio.ini</code>, not <code>\src</code> by itself.</p>
 <p>This is the original PlatformIO layout, not the resulting Coder project:</p><pre class="docs-tree"><code>\PlatformIO_Blink_Serial
@@ -154,7 +154,7 @@ monitor_speed = 115200</code></pre>
 <div class="docs-note"><strong>Important:</strong> this is <strong>project library cleanup</strong>, not compiler cache cleaning. A library used only for another board configuration, future code, an external script, or a nonstandard dynamic inclusion might not be detected. Back up such libraries outside <code>\libs</code> before the first successful build. A normal copy-based import does not remove libraries from the shared Arduino IDE folder.</div>
 <h3 id="libraries-new">3. Use the same workflow for new projects</h3>
 <ol>
-<li>Create a new project, for example <code>MyProject2</code>. Coder creates the project folder and <code>\libs</code>.</li>
+<li>Create a new project, for example <code>MyProject2</code>. Coder creates the project folder, <code>main.cpp</code> and <code>\libs</code>.</li>
 <li>Add likely dependencies using <strong>Libraries</strong> or copy folders into <code>\libs</code>.</li>
 <li>Write your code with the necessary <code>#include</code> directives and complete the first successful Build.</li>
 <li>Review the cleanup report: Coder retains used libraries and their dependencies, removing the recognized extras.</li>
