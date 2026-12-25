@@ -2827,11 +2827,3 @@ html.feed-page.feed-native-scroll{scroll-snap-type:none !important;scroll-behavi
 /* Trema mirror note: Arduino C++ only */
 .trema-note{display:block;margin-top:7px;font-size:12px;font-weight:600;line-height:1.40;letter-spacing:0;color:var(--muted)}
 .spotlight-kicker .trema-note{display:inline;margin:0 0 0 5px;font-size:10px;font-weight:700;letter-spacing:.04em}
-
-/* FAQ answer expands inside its own grid cell: other questions stay visible,
-   the open card grows its row and slide fit re-checks after the flip settles. */
-@media (min-width:951px){
-  html.feed-page .faq-grid:has(details[open]){
-    grid-template-rows:auto;
-  }
-}
