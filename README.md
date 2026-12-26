@@ -32,7 +32,6 @@ Rust (beta) is available in [ESP32 Coder](https://github.com/RAAMVZ/ESP32-Coder)
 |---|---|
 | 🌐 **Works offline** | Fully offline once Arduino AVR Boards, tools and libraries are installed. |
 | 🧰 **All in one app** | Editor, AVR-GCC builder, AVRDUDE flasher, Serial Monitor and Plotter. |
-| 🦀 **Rust (beta) in sister apps** | Rust (beta) projects are supported in [ESP32 Coder](https://github.com/RAAMVZ/ESP32-Coder) and [Pico Coder](https://github.com/RAAMVZ/Pico-Coder); AVR Coder focuses on Arduino C++. |
 | ⚡ **Turbo builds** | Parallel compilation, persistent object cache and reuse of compiled files. |
 | 🔍 **Smart dependency scan** | Finds required libraries via `#include`, skips unused sources and cleans up unused project libraries after a successful build. |
 | 🔌 **Arduino AVR boards** | UNO, Nano, Mega 2560, Leonardo, Micro, Pro Mini and other boards from the Arduino AVR Boards package. |
