@@ -77,7 +77,7 @@
 <p class="docs-muted">An internet connection is needed for the initial component download. Once installed, local editing, compilation and flashing can work offline.</p></section>
 <section class="docs-section" id="coder-project"><div class="docs-step">03 / NATIVE PROJECT</div><h2>Open a native AVR Coder example</h2>
 <p><strong>AVR_Demo_Blink</strong> is a minimal Arduino UNO project: the sketch blinks the built-in LED (<code>LED_BUILTIN</code>) every 500 ms. The archive contains the <code>.cpp</code> source, the <code>avrcoder.ini</code> configuration and the <code>\libs</code> folder, which makes it a native Coder project. New projects created by the app also use the <code>.cpp</code> extension.</p>
-<pre class="docs-tree"><code>\AVR_Demo_Blink
+<pre class="docs-tree"><code>\AVR Coder\Projects\AVR_Demo_Blink
 ├── \libs                ← project-local libraries
 ├── AVR_Demo_Blink.cpp
 ├── avrcoder.ini         ← project configuration
@@ -116,7 +116,7 @@ Build completed successfully.</code></pre>
 
 void setup() { Serial.begin(115200); pinMode(LED_PIN, OUTPUT); }
 void loop() { digitalWrite(LED_PIN, HIGH); delay(500); digitalWrite(LED_PIN, LOW); delay(500); }</code></pre>
-<ol><li><a download="" href="assets/Arduino_Import_Example.zip">Download the Arduino import example ↓</a> and extract it <strong>outside</strong> Coder's Projects directory.</li><li>Choose <strong>Open → Import Arduino IDE project</strong>.</li><li>Select the <code>Arduino_Blink_Serial</code> <strong>folder</strong> containing the .ino file.</li><li>Set a new project name and confirm. The imported project appears under <code>\Projects</code>.</li><li>Confirm the board and dependencies, then choose <strong>Check</strong> or <strong>Build</strong>.</li></ol>
+<ol><li><a download="" href="assets/Arduino_Import_Example.zip">Download the Arduino import example ↓</a> and extract it <strong>outside</strong> Coder's Projects directory.</li><li>Choose <strong>Open → Import Arduino IDE project</strong>.</li><li>Select the <code>Arduino_Blink_Serial</code> <strong>folder</strong> containing the .ino file.</li><li>Set a new project name and confirm. The imported project appears under <code>\AVR Coder\Projects</code>.</li><li>Confirm the board and dependencies, then choose <strong>Check</strong> or <strong>Build</strong>.</li></ol>
 <div class="docs-note">An imported Arduino sketch keeps the <code>.ino</code> extension and standard Arduino sketch preprocessing; a native <code>avrcoder.ini</code> is created for the project. Your Arduino IDE original is left unchanged. New projects created in AVR Coder use <code>.cpp</code>.</div><p>For larger Arduino sketches, you can <a href="#libraries-doc">copy the shared Arduino libraries into <code>\libs</code> and automatically prune unused libraries after a successful build</a>.</p></section>
 <section class="docs-section" id="platformio"><div class="docs-step">05 / PLATFORMIO IMPORT</div><h2>Import a PlatformIO project</h2>
 <p>Select the <strong>root project folder</strong> containing <code>platformio.ini</code>, not <code>\src</code> by itself.</p>
@@ -143,7 +143,7 @@ monitor_speed = 115200</code></pre>
 <li>Confirm and allow the copy to finish. Coder places the imported libraries <strong>in the current project's <code>\libs</code> directory</strong>, shows copy progress, and does not pre-filter all files by AVR architecture.</li>
 <li>Inspect <code>\libs</code> in the project tree. A normal copy-based import leaves the original Arduino IDE library directory unchanged.</li>
 </ol>
-<pre class="docs-tree"><code>\Projects
+<pre class="docs-tree"><code>\AVR Coder\Projects
 └── \MyProject1
     ├── MyProject1.cpp
     ├── avrcoder.ini
@@ -160,7 +160,7 @@ monitor_speed = 115200</code></pre>
 <li>Libraries used directly or transitively are retained. Recognized unused library folders are removed <strong>from the project only</strong> (normally <code>\libs</code>; cleanup can also cover project-local <code>\lib</code> and <code>\.pio\libdeps</code>).</li>
 <li>The Output console shows <code>LIBRARY CLEANUP REPORT AFTER SUCCESSFUL VERIFY/BUILD</code>, including the number of libraries scanned, removed, and kept. You can reinstall or reimport a library later if needed.</li>
 </ol>
-<pre class="docs-tree"><code>\MyProject1
+<pre class="docs-tree"><code>\AVR Coder\Projects\MyProject1
 ├── MyProject1.cpp
 ├── avrcoder.ini
 └── \libs
@@ -186,7 +186,7 @@ monitor_speed = 115200</code></pre>
 <ol>
 <li>Connect the board over USB and select its profile in the <strong>Board</strong> menu and the COM port in the <strong>Port</strong> menu.</li>
 <li>Open the firmware selector and choose <strong>.hex file</strong>.</li>
-<li>Pick the Intel HEX, for example <code>\Projects\AVR_Demo_Blink\build\AVR_Demo_Blink-uno.hex</code>.</li>
+<li>Pick the Intel HEX, for example <code>\AVR Coder\Projects\AVR_Demo_Blink\build\AVR_Demo_Blink-uno.hex</code>.</li>
 <li>Check the board settings. For Arduino Nano, open board settings (<kbd>F4</kbd>) and select the processor, including <strong>ATmega328P (Old Bootloader)</strong>.</li>
 <li>Click <strong>Upload</strong>. AVRDUDE writes and verifies the firmware; wait for the success message.</li>
 </ol>
