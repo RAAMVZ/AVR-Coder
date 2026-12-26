@@ -60,14 +60,14 @@
 <div class="docs-notice"><strong>We recommend downloading the ZIP archive containing the <code>AVR Coder</code> folder.</strong> On the <a href="https://github.com/RAAMVZ/AVR-Coder/releases/latest">latest GitHub release page</a>, choose the ZIP file. The separate <code>.exe</code> release asset is intended for automatic updates. Never run the app directly from the archive or a temporary directory: components, caches, projects, and settings need a permanent writable folder.</div>
 <ol><li>Open the <a href="https://github.com/RAAMVZ/AVR-Coder/releases/latest">latest AVR Coder release</a> and download the <strong>ZIP archive</strong>.</li><li>Create a permanent parent folder, such as <code>C:\Dev</code>, preferably outside OneDrive.</li><li>Extract the complete <strong><code>AVR Coder</code> folder</strong> from the ZIP into it. The app will be at <code>C:\Dev\AVR Coder</code>.</li><li>Run <code>avrcoder.exe</code> from that folder. Keep the entire working directory together; the standalone EXE release asset is reserved for the automatic update workflow.</li></ol>
 <pre class="docs-tree"><code>C:\Dev\AVR Coder
-├── avrcoder.exe
-├── \runtime          (components)
 ├── \Projects
 │   └── \MyProject1
 │       ├── \libs
 │       ├── MyProject1.cpp
 │       └── avrcoder.ini
-└── \build_temp       (may be created on build)</code></pre><p class="docs-muted">The build_temp directory is normally created alongside the app when building. For Unicode or OneDrive paths, Coder may relocate temporary build files to a local Windows directory.</p>
+├── \runtime          (components)
+├── \build_temp       (may be created on build)
+└── avrcoder.exe</code></pre><p class="docs-muted">The build_temp directory is normally created alongside the app when building. For Unicode or OneDrive paths, Coder may relocate temporary build files to a local Windows directory.</p>
 <h3 id="shared-projects">Shared projects folder for multiple PCs</h3>
 <p>In your local app, open <strong>Quick Start → Set Projects folder</strong>. Select the <code>Projects</code> folder on a network share or in a synced cloud folder, for example <code>\\Computer\AVR Coder\Projects</code>. The app verifies that project folders contain <code>avrcoder.ini</code> and checks write access. The remote app copy can stay closed.</p>
 <p>Editing requires write access. For cloud folders, your sync client transfers changes between computers, and builds run locally.</p>
@@ -79,9 +79,9 @@
 <p><strong>AVR_Demo_Blink</strong> is a minimal Arduino UNO project: the sketch blinks the built-in LED (<code>LED_BUILTIN</code>) every 500 ms. The archive contains the <code>.cpp</code> source, the <code>avrcoder.ini</code> configuration and the <code>\libs</code> folder, which makes it a native Coder project. New projects created by the app also use the <code>.cpp</code> extension.</p>
 <pre class="docs-tree"><code>\AVR Coder\Projects\AVR_Demo_Blink
 ├── \libs                ← project-local libraries
+├── \build               ← created by the first build
 ├── AVR_Demo_Blink.cpp
-├── avrcoder.ini         ← project configuration
-└── \build               ← created by the first build</code></pre>
+└── avrcoder.ini         ← project configuration</code></pre>
 <p class="docs-muted">When you create a new project, Coder creates the project folder, the main <code>main.cpp</code> source and \libs, but not \src or \include. The source and header files sit directly in the project root; recursive compilation of <code>\src</code> is supported for sketches.</p>
 <p>New projects can use the same <a href="#libraries-new">automatic library cleanup</a>: after a successful build, Coder keeps the used libraries and their dependencies in <code>\libs</code>.</p>
 <pre class="docs-code"><code>#include &lt;Arduino.h&gt;
@@ -121,11 +121,11 @@ void loop() { digitalWrite(LED_PIN, HIGH); delay(500); digitalWrite(LED_PIN, LOW
 <section class="docs-section" id="platformio"><div class="docs-step">05 / PLATFORMIO IMPORT</div><h2>Import a PlatformIO project</h2>
 <p>Select the <strong>root project folder</strong> containing <code>platformio.ini</code>, not <code>\src</code> by itself.</p>
 <p>This is the original PlatformIO layout, not the resulting Coder project:</p><pre class="docs-tree"><code>\PlatformIO_Blink_Serial
-├── platformio.ini
 ├── \src
 │   └── main.cpp
-└── \include
-    └── BlinkConfig.h</code></pre><p>After importing into Coder, main.cpp and BlinkConfig.h are placed in the new project root; Coder also creates avrcoder.ini and \libs.</p>
+├── \include
+│   └── BlinkConfig.h
+└── platformio.ini</code></pre><p>After importing into Coder, main.cpp and BlinkConfig.h are placed in the new project root; Coder also creates avrcoder.ini and \libs.</p>
 <pre class="docs-code"><code>[env:uno]
 platform = atmelavr
 board = uno
@@ -145,13 +145,13 @@ monitor_speed = 115200</code></pre>
 </ol>
 <pre class="docs-tree"><code>\AVR Coder\Projects
 └── \MyProject1
+    ├── \libs
+    │   ├── \ArduinoJson
+    │   ├── \LiquidCrystal
+    │   ├── \Adafruit_GFX
+    │   └── \Some_Unused_Library   ← initially copied too
     ├── MyProject1.cpp
-    ├── avrcoder.ini
-    └── \libs
-        ├── \ArduinoJson
-        ├── \LiquidCrystal
-        ├── \Adafruit_GFX
-        └── \Some_Unused_Library   ← initially copied too</code></pre>
+    └── avrcoder.ini</code></pre>
 <p class="docs-muted">You can also install individual libraries through the Libraries manager, search GitHub, or copy library folders directly into <code>\libs</code>. Libraries already shipped with Arduino AVR Boards usually do not need separate installation.</p>
 <h3 id="libraries-cleanup">2. What happens after the first successful build</h3>
 <ol>
@@ -161,12 +161,12 @@ monitor_speed = 115200</code></pre>
 <li>The Output console shows <code>LIBRARY CLEANUP REPORT AFTER SUCCESSFUL VERIFY/BUILD</code>, including the number of libraries scanned, removed, and kept. You can reinstall or reimport a library later if needed.</li>
 </ol>
 <pre class="docs-tree"><code>\AVR Coder\Projects\MyProject1
+├── \libs
+│   ├── \ArduinoJson
+│   ├── \LiquidCrystal
+│   └── \Adafruit_GFX       ← required dependency retained
 ├── MyProject1.cpp
-├── avrcoder.ini
-└── \libs
-    ├── \ArduinoJson
-    ├── \LiquidCrystal
-    └── \Adafruit_GFX       ← required dependency retained</code></pre>
+└── avrcoder.ini</code></pre>
 <h3 id="libraries-new">3. Use the same workflow for new projects</h3>
 <ol>
 <li>Create a new project, for example <code>MyProject2</code>. Coder creates the project folder, <code>main.cpp</code> and <code>\libs</code>.</li>
