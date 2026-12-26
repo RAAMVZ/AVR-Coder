@@ -5,7 +5,8 @@
 ### Free portable offline IDE for Arduino AVR boards on Windows
 
 Arduino C++ for Arduino AVR Boards in one standalone app, with Arduino IDE and PlatformIO project import.<br />
-No VS Code, plugins or Arduino CLI required.
+No VS Code, plugins or Arduino CLI required.<br />
+Rust (beta) is available in [ESP32 Coder](https://github.com/RAAMVZ/ESP32-Coder) and [Pico Coder](https://github.com/RAAMVZ/Pico-Coder).
 
 [![Latest release](https://img.shields.io/github/v/release/RAAMVZ/AVR-Coder?label=release&color=2ea44f)](https://github.com/RAAMVZ/AVR-Coder/releases/latest)
 [![Downloads](https://img.shields.io/github/downloads/RAAMVZ/AVR-Coder/total?color=blue)](https://github.com/RAAMVZ/AVR-Coder/releases)
@@ -19,7 +20,7 @@ No VS Code, plugins or Arduino CLI required.
 
 <br />
 
-<img src="docs/assets/interface-en-coder-css.png" width="900" alt="AVR Coder main window: project tree, code editor and Intel HEX build output" />
+<img src="docs/assets/interface-light-en-coder-css.png?v=shots-26-12" width="900" alt="AVR Coder main window in the light theme: project tree, code editor and Intel HEX build output" />
 
 </div>
 
@@ -31,6 +32,7 @@ No VS Code, plugins or Arduino CLI required.
 |---|---|
 | 🌐 **Works offline** | Fully offline once Arduino AVR Boards, tools and libraries are installed. |
 | 🧰 **All in one app** | Editor, AVR-GCC builder, AVRDUDE flasher, Serial Monitor and Plotter. |
+| 🦀 **Rust (beta) in sister apps** | Rust (beta) projects are supported in [ESP32 Coder](https://github.com/RAAMVZ/ESP32-Coder) and [Pico Coder](https://github.com/RAAMVZ/Pico-Coder); AVR Coder focuses on Arduino C++. |
 | ⚡ **Turbo builds** | Parallel compilation, persistent object cache and reuse of compiled files. |
 | 🔍 **Smart dependency scan** | Finds required libraries via `#include`, skips unused sources and cleans up unused project libraries after a successful build. |
 | 🔌 **Arduino AVR boards** | UNO, Nano, Mega 2560, Leonardo, Micro, Pro Mini and other boards from the Arduino AVR Boards package. |
@@ -57,8 +59,8 @@ Want to try it right away? Grab a sample project:
 
 <table>
   <tr>
-    <td align="center"><img src="docs/assets/serial-en-coder-css.png" alt="Serial Monitor" /><br /><b>Serial Monitor</b></td>
-    <td align="center"><img src="docs/assets/plotter-en-coder-css.png" alt="Plotter" /><br /><b>Real-time Plotter</b></td>
+    <td align="center"><img src="docs/assets/serial-en-coder-css.png?v=shots-26-12" alt="Serial Monitor" /><br /><b>Serial Monitor</b></td>
+    <td align="center"><img src="docs/assets/plotter-en-coder-css.png?v=shots-26-12" alt="Plotter" /><br /><b>Real-time Plotter</b></td>
   </tr>
 </table>
 
@@ -123,7 +125,13 @@ Every release is checked and signed, and the reports are public:
 <details>
 <summary><b>Do I need Arduino IDE, PlatformIO, VS Code or Arduino CLI?</b></summary>
 
-No. AVR Coder is a standalone Windows app. Arduino AVR Boards, AVR-GCC, avr-libc, AVRDUDE and Arduino Ctags are installed from its interface.
+No. AVR Coder is a standalone Windows app for Arduino C++. Arduino AVR Boards, AVR-GCC, avr-libc, AVRDUDE and Arduino Ctags are installed from its interface.
+</details>
+
+<details>
+<summary><b>Does AVR Coder support Rust?</b></summary>
+
+No. AVR Coder focuses on Arduino C++; Rust (beta) projects are available in [ESP32 Coder](https://github.com/RAAMVZ/ESP32-Coder) and [Pico Coder](https://github.com/RAAMVZ/Pico-Coder).
 </details>
 
 <details>
