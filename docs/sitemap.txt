@@ -8,3 +8,8 @@ https://raamvz.github.io/AVR-Coder/security-ru.html
 https://raamvz.github.io/AVR-Coder/security-en.html
 https://raamvz.github.io/AVR-Coder/sigstore-ru.html
 https://raamvz.github.io/AVR-Coder/sigstore-en.html
+https://raamvz.github.io/AVR-Coder/arduino-ide-na-russkom.html
+https://raamvz.github.io/AVR-Coder/arduino-ide-dlya-avr.html
+https://raamvz.github.io/AVR-Coder/arduino-uno-ide.html
+https://raamvz.github.io/AVR-Coder/arduino-ide-dlya-shkol.html
+https://raamvz.github.io/AVR-Coder/trema-ide-avr.html
