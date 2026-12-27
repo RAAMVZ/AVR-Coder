@@ -62,4 +62,24 @@
     <xhtml:link rel="alternate" hreflang="ru" href="https://raamvz.github.io/AVR-Coder/sigstore-ru.html" />
     <xhtml:link rel="alternate" hreflang="en" href="https://raamvz.github.io/AVR-Coder/sigstore-en.html" />
   </url>
+  <url>
+    <loc>https://raamvz.github.io/AVR-Coder/arduino-ide-na-russkom.html</loc>
+    <lastmod>2026-12-27</lastmod>
+  </url>
+  <url>
+    <loc>https://raamvz.github.io/AVR-Coder/arduino-ide-dlya-avr.html</loc>
+    <lastmod>2026-12-27</lastmod>
+  </url>
+  <url>
+    <loc>https://raamvz.github.io/AVR-Coder/arduino-uno-ide.html</loc>
+    <lastmod>2026-12-27</lastmod>
+  </url>
+  <url>
+    <loc>https://raamvz.github.io/AVR-Coder/arduino-ide-dlya-shkol.html</loc>
+    <lastmod>2026-12-27</lastmod>
+  </url>
+  <url>
+    <loc>https://raamvz.github.io/AVR-Coder/trema-ide-avr.html</loc>
+    <lastmod>2026-12-27</lastmod>
+  </url>
 </urlset>
