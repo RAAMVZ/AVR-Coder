@@ -6,7 +6,6 @@
 
 Arduino C++ for Arduino AVR Boards in one standalone app, with Arduino IDE and PlatformIO project import.<br />
 No VS Code, plugins or Arduino CLI required.<br />
-Rust (beta) is available in [ESP32 Coder](https://github.com/RAAMVZ/ESP32-Coder) and [Pico Coder](https://github.com/RAAMVZ/Pico-Coder).
 
 [![Latest release](https://img.shields.io/github/v/release/RAAMVZ/AVR-Coder?label=release&color=2ea44f)](https://github.com/RAAMVZ/AVR-Coder/releases/latest)
 [![Downloads](https://img.shields.io/github/downloads/RAAMVZ/AVR-Coder/total?color=blue)](https://github.com/RAAMVZ/AVR-Coder/releases)
