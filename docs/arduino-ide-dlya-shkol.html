@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1" name="viewport"/>
+<title>Arduino IDE для школ и кружков робототехники | AVR Coder</title>
+<meta name="description" content="Бесплатная среда для Arduino AVR для школьных кабинетов и кружков: русский интерфейс, работа офлайн после установки компонентов, портативный ZIP, без лицензий и регистрации."/>
+<meta content="index,follow,max-image-preview:large" name="robots"/>
+<meta content="#080d16" name="theme-color"/>
+<link href="https://raamvz.github.io/AVR-Coder/arduino-ide-dlya-shkol.html" rel="canonical"/>
+<meta content="article" property="og:type"/>
+<meta content="AVR Coder" property="og:site_name"/>
+<meta content="ru_RU" property="og:locale"/>
+<meta property="og:title" content="Arduino IDE для школ и кружков робототехники | AVR Coder"/>
+<meta property="og:description" content="Бесплатная среда для Arduino AVR для школьных кабинетов и кружков: русский интерфейс, работа офлайн после установки компонентов, портативный ZIP, без лицензий и регистрации."/>
+<meta property="og:url" content="https://raamvz.github.io/AVR-Coder/arduino-ide-dlya-shkol.html"/>
+<meta content="https://raamvz.github.io/AVR-Coder/assets/social-preview.png" property="og:image"/>
+<meta content="1200" property="og:image:width"/>
+<meta content="630" property="og:image:height"/>
+<meta name="twitter:card" content="summary_large_image"/>
+<meta name="twitter:title" content="Arduino IDE для школ и кружков робототехники | AVR Coder"/>
+<meta name="twitter:description" content="Бесплатная среда для Arduino AVR для школьных кабинетов и кружков: русский интерфейс, работа офлайн после установки компонентов, портативный ZIP, без лицензий и регистрации."/>
+<meta name="twitter:image" content="https://raamvz.github.io/AVR-Coder/assets/social-preview.png"/>
+<link rel="icon" href="assets/favicon.ico?v=117-transparent" type="image/x-icon">
+<link rel="apple-touch-icon" href="assets/avrcoder-icon.png?v=117-cutout">
+<link href="style.css?v=seo-pages-1" rel="stylesheet"/>
+<script defer src="site-config.js?v=v1.1.5"></script>
+<script defer src="download-zip.js?v=seo-pages-1"></script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Главная","item":"https://raamvz.github.io/AVR-Coder/ru.html"},{"@type":"ListItem","position":2,"name":"Arduino IDE для школ","item":"https://raamvz.github.io/AVR-Coder/arduino-ide-dlya-shkol.html"}]}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","headline":"Arduino IDE для школ и кружков робототехники | AVR Coder","description":"Бесплатная среда для Arduino AVR для школьных кабинетов и кружков: русский интерфейс, работа офлайн после установки компонентов, портативный ZIP, без лицензий и регистрации.","inLanguage":"ru","mainEntityOfPage":"https://raamvz.github.io/AVR-Coder/arduino-ide-dlya-shkol.html","datePublished":"2026-12-27","dateModified":"2026-12-27","author":{"@type":"Organization","name":"RAAMVZ","url":"https://github.com/RAAMVZ"},"publisher":{"@type":"Organization","name":"RAAMVZ","url":"https://github.com/RAAMVZ"},"image":"https://raamvz.github.io/AVR-Coder/assets/social-preview.png"}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"AVR Coder бесплатен для школ?","acceptedAnswer":{"@type":"Answer","text":"Да. AVR Coder распространяется бесплатно, лицензионные ключи и регистрация не требуются. Для школ и компаний платные лицензии нужны только для Trema IDE, а не для AVR Coder."}},{"@type":"Question","name":"Можно ли работать в классе без интернета?","acceptedAnswer":{"@type":"Answer","text":"Да, после установки компонентов и библиотек. Сборка и прошивка выполняются локально; интернет нужен только для первичной загрузки компонентов и новых библиотек."}},{"@type":"Question","name":"Есть ли в AVR Coder школьный режим?","acceptedAnswer":{"@type":"Answer","text":"Нет. В AVR Coder нет школьного режима, ученических профилей и управления классом. Эти функции есть в Trema IDE; ссылка на сравнение — в статье."}},{"@type":"Question","name":"Подходит ли AVR Coder для Arduino Nano из школьного набора?","acceptedAnswer":{"@type":"Answer","text":"Да. Для старых плат Nano выберите процессор ATmega328P (Old Bootloader) в настройках платы клавишей F4."}},{"@type":"Question","name":"Входит ли AVR Coder в реестр российского ПО?","acceptedAnswer":{"@type":"Answer","text":"Нет, AVR Coder в реестре не заявлен. В реестре российского ПО есть Trema IDE (№ 36297 от 01.12.2026)."}}]}</script>
+</head>
+<body id="top">
+<div aria-hidden="true" class="ambient ambient-a"></div><div aria-hidden="true" class="ambient ambient-b"></div>
+<header class="site-header docs-header"><div class="container header-inner">
+<a aria-label="ESP32 Coder" class="brand-partner" href="https://raamvz.github.io/ESP32-Coder/"><img alt="ESP32 Coder" decoding="async" height="538" src="assets/esp32coder-logo.png" width="1881"/></a><a aria-label="Pico Coder" class="brand-partner" href="https://raamvz.github.io/Pico-Coder/"><img alt="Pico Coder" decoding="async" height="538" src="assets/picocoder-logo-black.png" width="1881"/></a><a aria-label="AVR Coder" aria-current="page" class="brand is-current" href="ru.html"><img alt="AVR Coder" class="brand-logo-full" height="538" src="assets/avrcoder-logo-black.png" width="1641"/></a>
+<nav aria-label="Навигация" class="main-nav docs-top-nav"><a href="ru.html">Главная</a><a href="docs-ru.html">Документация</a><a href="ru.html#articles">Статьи</a></nav>
+<a class="nav-download" href="https://github.com/RAAMVZ/AVR-Coder/releases/latest" data-download-zip="">Скачать ↗</a>
+</div></header>
+<main class="docs-page seo-page">
+<section class="container docs-hero">
+<div class="docs-breadcrumb"><a href="ru.html">Главная</a><span>/</span><span>Arduino IDE для школ</span></div>
+<div class="eyebrow">ДЛЯ ШКОЛ И КРУЖКОВ</div>
+<h1>Arduino IDE для школ и <em>кружков робототехники</em></h1>
+<p>AVR Coder — бесплатная русскоязычная среда для Arduino AVR, которую удобно использовать в кабинетах и на занятиях робототехникой: без лицензий, регистрации и обязательного интернета на уроке.</p>
+<div class="seo-hero-actions"><a class="btn btn-primary" href="https://github.com/RAAMVZ/AVR-Coder/releases/latest" data-download-zip="">Скачать для Windows</a><a class="btn btn-subtle" href="docs-ru.html">Документация ↗</a></div>
+<ul class="seo-hero-facts" aria-label="Коротко о главном"><li>Бесплатно, без лицензий и аккаунтов</li><li>Русский и английский интерфейс</li><li>Офлайн после установки компонентов</li><li>Общая папка Projects для нескольких ПК</li></ul>
+</section>
+<div class="container docs-layout">
+<aside class="docs-sidebar">
+<div class="docs-sidebar-title">СОДЕРЖАНИЕ</div>
+<a href="#why">01 · Почему для класса</a>
+<a href="#prepare">02 · Подготовка кабинета</a>
+<a href="#lessons">03 · На занятиях</a>
+<a href="#nano">04 · Nano и загрузчик</a>
+<a href="#limits">05 · Ограничения</a>
+<a href="#faq">06 · Частые вопросы</a>
+<div class="docs-sidebar-title seo-sidebar-title">ДРУГИЕ ТЕМЫ</div>
+<a href="arduino-ide-na-russkom.html">Arduino IDE на русском</a>
+<a href="arduino-ide-dlya-avr.html">Arduino IDE для AVR</a>
+<a href="arduino-uno-ide.html">Arduino Uno IDE</a>
+<a href="trema-ide-avr.html">Trema IDE или AVR Coder</a>
+</aside>
+<div class="docs-body">
+<section class="docs-section" id="why"><div class="docs-step">01 / ЗАЧЕМ</div><h2>Почему AVR Coder удобен для школьного кабинета</h2>
+<p>В большинстве школьных наборов по робототехнике используются платы Arduino UNO и Nano. AVR Coder создан именно для официального пакета Arduino AVR Boards, поэтому не требует осваивать универсальную IDE с десятками плат.</p>
+<ul>
+<li><strong>Русский интерфейс</strong> — ученикам проще ориентироваться в меню и подсказках. Есть и английский язык.</li>
+<li><strong>Бесплатно и без аккаунтов</strong> — не нужны лицензионные ключи, регистрация и оплата для каждого рабочего места.</li>
+<li><strong>Работает офлайн</strong> — после установки компонентов сборка и прошивка идут без интернета и VPN.</li>
+<li><strong>Портативный ZIP</strong> — папку <code>AVR Coder</code> можно подготовить на одном компьютере и перенести на другие.</li>
+<li><strong>Общая папка проектов</strong> — в «Быстром старте» можно задать <code>Projects</code> на сетевом ресурсе или в синхронизируемом облаке.</li>
+</ul>
+<div class="docs-note">AVR Coder не содержит школьного режима, классного журнала или управления учениками. Если нужны кабинет организации, лицензии для классов и школьный режим — обратите внимание на <a href="trema-ide-avr.html">Trema IDE</a>.</div>
+</section>
+<section class="docs-section" id="prepare"><div class="docs-step">02 / ПОДГОТОВКА</div><h2>Как подготовить кабинет к занятиям</h2>
+<ol>
+<li>Скачайте ZIP с <a href="https://github.com/RAAMVZ/AVR-Coder/releases/latest" data-download-zip="">последним релизом AVR Coder</a> и распакуйте папку <code>AVR Coder</code> в постоянный каталог, например <code>C:\Dev\AVR Coder</code>.</li>
+<li>Запустите <code>avrcoder.exe</code> и в разделе «Компоненты» установите <strong>Arduino AVR Boards, AVR-GCC, avr-libc, AVRDUDE и Arduino Ctags</strong>.</li>
+<li>Установите библиотеки, которые понадобятся для уроков (например, для датчиков и дисплеев).</li>
+<li>Проверьте сборку и прошивку на одной плате Arduino UNO или Nano, затем подготовьте копию папки для остальных компьютеров кабинета.</li>
+<li>Для общих проектов задайте папку <code>Projects</code> на сетевом диске или в облаке через «Быстрый старт» → «Задать папку проектов».</li>
+</ol>
+<p>После установки компонентов интернет на уроках не требуется. Новые библиотеки и обновления, как и везде, загружаются онлайн заранее.</p>
+</section>
+<section class="docs-section" id="lessons"><div class="docs-step">03 / НА ЗАНЯТИЯХ</div><h2>Что можно делать на уроках</h2>
+<ul>
+<li><strong>Первый скетч и мигание светодиодом</strong> — готовый пример <code>AVR_Demo_Blink</code> для Arduino UNO.</li>
+<li><strong>Кнопки, датчики, светодиоды, зуммер</strong> — обычные Arduino C++ скетчи, которые собираются в Intel HEX.</li>
+<li><strong>Монитор порта и плоттер</strong> — наглядный вывод показаний датчиков и графиков.</li>
+<li><strong>Импорт готовых скетчей Arduino IDE</strong> — если у учителя уже есть методичка с .ino, её можно импортировать; скетч преобразуется в проект с главным файлом <code>.cpp</code>.</li>
+<li><strong>Прошивка готового HEX</strong> — можно заранее собрать прошивку и раздать её для загрузки на платы.</li>
+</ul>
+</section>
+<section class="docs-section" id="nano"><div class="docs-step">04 / ЧАСТАЯ ПРОБЛЕМА</div><h2>Arduino Nano: выберите правильный загрузчик</h2>
+<p>Школьные наборы часто комплектуются Arduino Nano. Если плата не прошивается, причина обычно в загрузчике: у старых клонов используется <strong>ATmega328P (Old Bootloader)</strong>.</p>
+<p>Откройте настройки платы клавишей <kbd>F4</kbd> и выберите нужный процессор. После этого повторите «Загрузить». Если порт занят, закройте монитор порта — AVR Coder сам освобождает COM-порт перед прошивкой.</p>
+</section>
+<section class="docs-section" id="limits"><div class="docs-step">05 / ЧЕСТНО ОБ ОГРАНИЧЕНИЯХ</div><h2>Что важно знать</h2>
+<ul>
+<li>AVR Coder — программа для Windows x64; версии для Linux и «Альт Образования» нет. Если в кабинете Linux или Альт — смотрите Trema IDE.</li>
+<li>Поддерживаются только платы Arduino AVR. Для ESP32 и Pico нужны другие среды.</li>
+<li>Нет реестра российского ПО и лицензий по счёту. Если это требование закупки — Trema IDE включена в реестр (№ 36297 от 01.12.2026).</li>
+<li>Нет централизованного управления лицензиями и ученическими профилями — это не школьная LMS, а среда разработки.</li>
+</ul>
+</section>
+<section class="docs-section" id="faq"><div class="docs-step">06 / ВОПРОСЫ И ОТВЕТЫ</div><h2>Частые вопросы</h2>
+<details><summary>AVR Coder бесплатен для школ?</summary><p>Да. AVR Coder распространяется бесплатно, лицензионные ключи и регистрация не требуются. Для школ и компаний платные лицензии нужны только для Trema IDE, а не для AVR Coder.</p></details>
+<details><summary>Можно ли работать в классе без интернета?</summary><p>Да, после установки компонентов и библиотек. Сборка и прошивка выполняются локально; интернет нужен только для первичной загрузки компонентов и новых библиотек.</p></details>
+<details><summary>Есть ли в AVR Coder школьный режим?</summary><p>Нет. В AVR Coder нет школьного режима, ученических профилей и управления классом. Эти функции есть в Trema IDE; ссылка на сравнение — в статье.</p></details>
+<details><summary>Подходит ли AVR Coder для Arduino Nano из школьного набора?</summary><p>Да. Для старых плат Nano выберите процессор ATmega328P (Old Bootloader) в настройках платы клавишей F4.</p></details>
+<details><summary>Входит ли AVR Coder в реестр российского ПО?</summary><p>Нет, AVR Coder в реестре не заявлен. В реестре российского ПО есть Trema IDE (№ 36297 от 01.12.2026).</p></details>
+</section>
+<section class="docs-section" id="related"><div class="docs-step">ЧИТАЙТЕ ТАКЖЕ</div><h2>Другие материалы по теме</h2><div class="seo-related"><a href="arduino-ide-na-russkom.html"><span>ARDUINO IDE НА РУССКОМ</span><strong>Arduino IDE на русском</strong></a><a href="arduino-ide-dlya-avr.html"><span>ARDUINO IDE ДЛЯ AVR</span><strong>Arduino IDE для AVR</strong></a><a href="arduino-uno-ide.html"><span>ARDUINO UNO IDE</span><strong>Arduino Uno IDE</strong></a><a href="trema-ide-avr.html"><span>СРАВНЕНИЕ</span><strong>Trema IDE или AVR Coder</strong></a></div></section>
+<section class="seo-cta" id="download-cta"><h2>Попробуйте AVR Coder</h2><p>AVR Coder — бесплатное приложение для Windows x64. Рекомендуем скачивать ZIP-архив с папкой AVR Coder.</p><div class="seo-hero-actions"><a class="btn btn-primary" href="https://github.com/RAAMVZ/AVR-Coder/releases/latest" data-download-zip="">Скачать для Windows</a><a class="btn btn-subtle" href="docs-ru.html">Открыть документацию ↗</a></div></section>
+
+</div>
+</div>
+</main>
+<footer class="site-footer"><div class="container footer-inner"><a class="footer-brand" href="ru.html"><img alt="AVR Coder" class="footer-brand-logo" height="512" src="assets/avrcoder-icon.png?v=117-cutout" width="512"/></a><div class="footer-copy"><p>AVR Coder — сфокусированная среда разработки для Arduino AVR</p><p class="docs-footer-meta">AVR Coder · статьи</p></div><div class="footer-links"><a href="ru.html">Главная</a><a href="docs-ru.html">Документация</a><a href="ru.html#articles">Статьи</a><a href="https://github.com/RAAMVZ/AVR-Coder">GitHub</a><a href="#top">Наверх ↑</a></div></div></footer>
+<span id="site-total-visits" class="site-total-visits" data-counter-locale="ru" aria-label="Всего посещений сайта"></span>
+<script defer src="visit-counter.js?v=abacus1"></script>
+</body></html>
