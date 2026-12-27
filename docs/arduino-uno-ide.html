@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1" name="viewport"/>
+<title>Arduino Uno IDE на русском — программа для Arduino Uno | AVR Coder</title>
+<meta name="description" content="Бесплатная IDE для Arduino Uno и ATmega328P: AVR Coder — русский интерфейс, сборка скетчей Arduino C++, прошивка через AVRDUDE, готовый Intel HEX, импорт Arduino IDE."/>
+<meta content="index,follow,max-image-preview:large" name="robots"/>
+<meta content="#080d16" name="theme-color"/>
+<link href="https://raamvz.github.io/AVR-Coder/arduino-uno-ide.html" rel="canonical"/>
+<meta content="article" property="og:type"/>
+<meta content="AVR Coder" property="og:site_name"/>
+<meta content="ru_RU" property="og:locale"/>
+<meta property="og:title" content="Arduino Uno IDE на русском — программа для Arduino Uno | AVR Coder"/>
+<meta property="og:description" content="Бесплатная IDE для Arduino Uno и ATmega328P: AVR Coder — русский интерфейс, сборка скетчей Arduino C++, прошивка через AVRDUDE, готовый Intel HEX, импорт Arduino IDE."/>
+<meta property="og:url" content="https://raamvz.github.io/AVR-Coder/arduino-uno-ide.html"/>
+<meta content="https://raamvz.github.io/AVR-Coder/assets/social-preview.png" property="og:image"/>
+<meta content="1200" property="og:image:width"/>
+<meta content="630" property="og:image:height"/>
+<meta name="twitter:card" content="summary_large_image"/>
+<meta name="twitter:title" content="Arduino Uno IDE на русском — программа для Arduino Uno | AVR Coder"/>
+<meta name="twitter:description" content="Бесплатная IDE для Arduino Uno и ATmega328P: AVR Coder — русский интерфейс, сборка скетчей Arduino C++, прошивка через AVRDUDE, готовый Intel HEX, импорт Arduino IDE."/>
+<meta name="twitter:image" content="https://raamvz.github.io/AVR-Coder/assets/social-preview.png"/>
+<link rel="icon" href="assets/favicon.ico?v=117-transparent" type="image/x-icon">
+<link rel="apple-touch-icon" href="assets/avrcoder-icon.png?v=117-cutout">
+<link href="style.css?v=seo-pages-1" rel="stylesheet"/>
+<script defer src="site-config.js?v=v1.1.5"></script>
+<script defer src="download-zip.js?v=seo-pages-1"></script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Главная","item":"https://raamvz.github.io/AVR-Coder/ru.html"},{"@type":"ListItem","position":2,"name":"Arduino Uno IDE","item":"https://raamvz.github.io/AVR-Coder/arduino-uno-ide.html"}]}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","headline":"Arduino Uno IDE на русском — программа для Arduino Uno | AVR Coder","description":"Бесплатная IDE для Arduino Uno и ATmega328P: AVR Coder — русский интерфейс, сборка скетчей Arduino C++, прошивка через AVRDUDE, готовый Intel HEX, импорт Arduino IDE.","inLanguage":"ru","mainEntityOfPage":"https://raamvz.github.io/AVR-Coder/arduino-uno-ide.html","datePublished":"2026-12-27","dateModified":"2026-12-27","author":{"@type":"Organization","name":"RAAMVZ","url":"https://github.com/RAAMVZ"},"publisher":{"@type":"Organization","name":"RAAMVZ","url":"https://github.com/RAAMVZ"},"image":"https://raamvz.github.io/AVR-Coder/assets/social-preview.png"}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Подходит ли AVR Coder для Arduino UNO?","acceptedAnswer":{"@type":"Answer","text":"Да, Arduino UNO — одна из основных поддерживаемых плат. В AVR Coder есть готовый пример AVR_Demo_Blink для UNO (ATmega328P)."}},{"@type":"Question","name":"Нужно ли устанавливать Arduino IDE?","acceptedAnswer":{"@type":"Answer","text":"Нет. AVR Coder — самостоятельная среда. При необходимости можно импортировать существующий скетч Arduino IDE."}},{"@type":"Question","name":"Как прошить готовый HEX в Arduino UNO?","acceptedAnswer":{"@type":"Answer","text":"Откройте раздел «Прошивка» → «Файл .hex», выберите плату Arduino UNO, файл и COM-порт. AVRDUDE запишет и проверит прошивку."}},{"@type":"Question","name":"Почему не прошивается Arduino Nano?","acceptedAnswer":{"@type":"Answer","text":"Для старых Nano требуется загрузчик Old Bootloader. Откройте настройки платы клавишей F4 и выберите процессор ATmega328P (Old Bootloader)."}}]}</script>
+</head>
+<body id="top">
+<div aria-hidden="true" class="ambient ambient-a"></div><div aria-hidden="true" class="ambient ambient-b"></div>
+<header class="site-header docs-header"><div class="container header-inner">
+<a aria-label="ESP32 Coder" class="brand-partner" href="https://raamvz.github.io/ESP32-Coder/"><img alt="ESP32 Coder" decoding="async" height="538" src="assets/esp32coder-logo.png" width="1881"/></a><a aria-label="Pico Coder" class="brand-partner" href="https://raamvz.github.io/Pico-Coder/"><img alt="Pico Coder" decoding="async" height="538" src="assets/picocoder-logo-black.png" width="1881"/></a><a aria-label="AVR Coder" aria-current="page" class="brand is-current" href="ru.html"><img alt="AVR Coder" class="brand-logo-full" height="538" src="assets/avrcoder-logo-black.png" width="1641"/></a>
+<nav aria-label="Навигация" class="main-nav docs-top-nav"><a href="ru.html">Главная</a><a href="docs-ru.html">Документация</a><a href="ru.html#articles">Статьи</a></nav>
+<a class="nav-download" href="https://github.com/RAAMVZ/AVR-Coder/releases/latest" data-download-zip="">Скачать ↗</a>
+</div></header>
+<main class="docs-page seo-page">
+<section class="container docs-hero">
+<div class="docs-breadcrumb"><a href="ru.html">Главная</a><span>/</span><span>Arduino Uno IDE</span></div>
+<div class="eyebrow">ARDUINO UNO IDE</div>
+<h1>Arduino Uno IDE: <em>программа для Uno, Nano и ATmega328P</em></h1>
+<p>AVR Coder — бесплатная русскоязычная среда для Arduino UNO и других плат AVR. Она собирает скетчи в Intel HEX, прошивает плату через AVRDUDE и работает офлайн после установки компонентов.</p>
+<div class="seo-hero-actions"><a class="btn btn-primary" href="https://github.com/RAAMVZ/AVR-Coder/releases/latest" data-download-zip="">Скачать для Windows</a><a class="btn btn-subtle" href="docs-ru.html">Документация ↗</a></div>
+<ul class="seo-hero-facts" aria-label="Коротко о главном"><li>Arduino UNO и ATmega328P</li><li>Русский и английский интерфейс</li><li>Готовый пример AVR_Demo_Blink</li><li>Windows x64 · бесплатно</li></ul>
+</section>
+<div class="container docs-layout">
+<aside class="docs-sidebar">
+<div class="docs-sidebar-title">СОДЕРЖАНИЕ</div>
+<a href="#why">01 · Почему AVR Coder</a>
+<a href="#start">02 · Первый проект</a>
+<a href="#uno">03 · ATmega328P</a>
+<a href="#boards">04 · Другие платы</a>
+<a href="#import">05 · Импорт</a>
+<a href="#limits">06 · Ограничения</a>
+<a href="#faq">07 · Частые вопросы</a>
+<div class="docs-sidebar-title seo-sidebar-title">ДРУГИЕ ТЕМЫ</div>
+<a href="arduino-ide-na-russkom.html">Arduino IDE на русском</a>
+<a href="arduino-ide-dlya-avr.html">Arduino IDE для AVR</a>
+<a href="arduino-ide-dlya-shkol.html">Arduino IDE для школ</a>
+<a href="trema-ide-avr.html">Trema IDE или AVR Coder</a>
+</aside>
+<div class="docs-body">
+<section class="docs-section" id="why"><div class="docs-step">01 / ЗАЧЕМ</div><h2>Программа для Arduino Uno без лишней настройки</h2>
+<p>Arduino UNO — одна из самых популярных плат для обучения и домашних проектов. Для неё нужна среда, которая не перегружена лишними платформами и позволяет быстро пройти путь от скетча до прошивки.</p>
+<p>AVR Coder — именно такая среда для Windows: она заточена под официальный пакет Arduino AVR Boards и плату UNO (ATmega328P). В комплекте — редактор, сборка Intel HEX и ELF, прошивка через AVRDUDE, монитор порта и плоттер.</p>
+</section>
+<section class="docs-section" id="start"><div class="docs-step">02 / ПЕРВЫЙ ПРОЕКТ</div><h2>Первый проект для Arduino UNO</h2>
+<ol>
+<li>Скачайте ZIP с <a href="https://github.com/RAAMVZ/AVR-Coder/releases/latest" data-download-zip="">последним релизом AVR Coder</a> и распакуйте папку <code>AVR Coder</code>.</li>
+<li>Запустите <code>avrcoder.exe</code> и выберите плату <strong>Arduino UNO</strong>.</li>
+<li>В разделе «Компоненты» установите <strong>Arduino AVR Boards, AVR-GCC, avr-libc, AVRDUDE и Arduino Ctags</strong>.</li>
+<li>Откройте готовый проект <code>AVR_Demo_Blink</code> или импортируйте свой скетч Arduino IDE.</li>
+<li>Подключите плату, выберите COM-порт и нажмите «Собрать», затем «Загрузить».</li>
+</ol>
+<p>После сборки в папке <code>\build</code> появятся <code>AVR_Demo_Blink-uno.elf</code> и <code>AVR_Demo_Blink-uno.hex</code>. Пример проверен сборкой для Arduino UNO (ATmega328P).</p>
+</section>
+<section class="docs-section" id="uno"><div class="docs-step">03 / ОСОБЕННОСТИ UNO</div><h2>Что важно знать про Arduino UNO и ATmega328P</h2>
+<ul>
+<li><strong>Плата и процессор.</strong> Arduino UNO в AVR Coder соответствует профилю <code>Arduino UNO</code> с микроконтроллером ATmega328P.</li>
+<li><strong>Загрузчик.</strong> Для плат с USB-загрузчиком AVR Coder выполняет сброс на 1200 бод и ожидает порт загрузчика.</li>
+<li><strong>HEX для тиражирования.</strong> Собранный <code>.hex</code> можно прошить в другие UNO через «Прошивка» → «Файл .hex» без исходников.</li>
+<li><strong>Мониторинг.</strong> Serial Monitor и плоттер помогают проверять датчики и отлаживать скетч; перед прошивкой монитор порта освобождает COM-порт.</li>
+</ul>
+</section>
+<section class="docs-section" id="boards"><div class="docs-step">04 / СЕМЕЙСТВО AVR</div><h2>Не только UNO: Nano, Mega, Leonardo</h2>
+<p>Та же среда работает с другими платами Arduino AVR Boards:</p>
+<ul>
+<li><strong>Arduino Nano</strong> — не забудьте выбрать процессор в настройках платы (F4); для старых клонов доступен <strong>ATmega328P (Old Bootloader)</strong>.</li>
+<li><strong>Arduino Mega 2560</strong> — для проектов с большим количеством выводов.</li>
+<li><strong>Leonardo, Micro, Pro Mini</strong> — профили и параметры берутся из установленного пакета Arduino AVR Boards.</li>
+</ul>
+<p>Подробнее о поддержке плат — в статье <a href="arduino-ide-dlya-avr.html">Arduino IDE для AVR</a>.</p>
+</section>
+<section class="docs-section" id="import"><div class="docs-step">05 / ПЕРЕХОД С ARDUINO IDE</div><h2>Как открыть существующий скетч Arduino UNO</h2>
+<p>Нажмите «Открыть» → «Импорт проекта Arduino IDE» и выберите папку скетча с файлом <code>.ino</code>. AVR Coder создаст новый проект с главным файлом <code>.cpp</code> в <code>\AVR Coder\Projects</code>; оригинал останется на месте.</p>
+<p>Библиотеки из общей папки Arduino IDE можно импортировать в <code>\libs</code> проекта. После первой успешной сборки лишние библиотеки удаляются автоматически. Также поддерживается импорт проектов PlatformIO.</p>
+</section>
+<section class="docs-section" id="limits"><div class="docs-step">06 / ОГРАНИЧЕНИЯ</div><h2>Что важно знать заранее</h2>
+<ul>
+<li><strong>Только Windows</strong> и только платы Arduino AVR.</li>
+<li><strong>Нет MicroPython и Rust</strong> — это Arduino C++ среда.</li>
+<li><strong>Не в реестре российского ПО</strong>; для школ и организаций с требованиями реестра смотрите <a href="trema-ide-avr.html">Trema IDE</a>.</li>
+</ul>
+</section>
+<section class="docs-section" id="faq"><div class="docs-step">07 / ВОПРОСЫ И ОТВЕТЫ</div><h2>Частые вопросы</h2>
+<details><summary>Подходит ли AVR Coder для Arduino UNO?</summary><p>Да, Arduino UNO — одна из основных поддерживаемых плат. В AVR Coder есть готовый пример AVR_Demo_Blink для UNO (ATmega328P).</p></details>
+<details><summary>Нужно ли устанавливать Arduino IDE?</summary><p>Нет. AVR Coder — самостоятельная среда. При необходимости можно импортировать существующий скетч Arduino IDE.</p></details>
+<details><summary>Как прошить готовый HEX в Arduino UNO?</summary><p>Откройте раздел «Прошивка» → «Файл .hex», выберите плату Arduino UNO, файл и COM-порт. AVRDUDE запишет и проверит прошивку.</p></details>
+<details><summary>Почему не прошивается Arduino Nano?</summary><p>Для старых Nano требуется загрузчик Old Bootloader. Откройте настройки платы клавишей F4 и выберите процессор ATmega328P (Old Bootloader).</p></details>
+</section>
+<section class="docs-section" id="related"><div class="docs-step">ЧИТАЙТЕ ТАКЖЕ</div><h2>Другие материалы по теме</h2><div class="seo-related"><a href="arduino-ide-na-russkom.html"><span>ARDUINO IDE НА РУССКОМ</span><strong>Arduino IDE на русском</strong></a><a href="arduino-ide-dlya-avr.html"><span>ARDUINO IDE ДЛЯ AVR</span><strong>Arduino IDE для AVR</strong></a><a href="arduino-ide-dlya-shkol.html"><span>ДЛЯ ШКОЛ И КРУЖКОВ</span><strong>Arduino IDE для школ</strong></a><a href="trema-ide-avr.html"><span>СРАВНЕНИЕ</span><strong>Trema IDE или AVR Coder</strong></a></div></section>
+<section class="seo-cta" id="download-cta"><h2>Попробуйте AVR Coder</h2><p>AVR Coder — бесплатное приложение для Windows x64. Рекомендуем скачивать ZIP-архив с папкой AVR Coder.</p><div class="seo-hero-actions"><a class="btn btn-primary" href="https://github.com/RAAMVZ/AVR-Coder/releases/latest" data-download-zip="">Скачать для Windows</a><a class="btn btn-subtle" href="docs-ru.html">Открыть документацию ↗</a></div></section>
+
+</div>
+</div>
+</main>
+<footer class="site-footer"><div class="container footer-inner"><a class="footer-brand" href="ru.html"><img alt="AVR Coder" class="footer-brand-logo" height="512" src="assets/avrcoder-icon.png?v=117-cutout" width="512"/></a><div class="footer-copy"><p>AVR Coder — сфокусированная среда разработки для Arduino AVR</p><p class="docs-footer-meta">AVR Coder · статьи</p></div><div class="footer-links"><a href="ru.html">Главная</a><a href="docs-ru.html">Документация</a><a href="ru.html#articles">Статьи</a><a href="https://github.com/RAAMVZ/AVR-Coder">GitHub</a><a href="#top">Наверх ↑</a></div></div></footer>
+<span id="site-total-visits" class="site-total-visits" data-counter-locale="ru" aria-label="Всего посещений сайта"></span>
+<script defer src="visit-counter.js?v=abacus1"></script>
+</body></html>
