@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1" name="viewport"/>
+<title>Arduino IDE для AVR: Uno, Nano, Mega и ATmega328P | AVR Coder</title>
+<meta name="description" content="Среда для Arduino AVR на Windows: AVR Coder собирает скетчи Arduino C++ в Intel HEX, прошивает через AVRDUDE, поддерживает Uno, Nano, Mega 2560, Leonardo и другие платы."/>
+<meta content="index,follow,max-image-preview:large" name="robots"/>
+<meta content="#080d16" name="theme-color"/>
+<link href="https://raamvz.github.io/AVR-Coder/arduino-ide-dlya-avr.html" rel="canonical"/>
+<meta content="article" property="og:type"/>
+<meta content="AVR Coder" property="og:site_name"/>
+<meta content="ru_RU" property="og:locale"/>
+<meta property="og:title" content="Arduino IDE для AVR: Uno, Nano, Mega и ATmega328P | AVR Coder"/>
+<meta property="og:description" content="Среда для Arduino AVR на Windows: AVR Coder собирает скетчи Arduino C++ в Intel HEX, прошивает через AVRDUDE, поддерживает Uno, Nano, Mega 2560, Leonardo и другие платы."/>
+<meta property="og:url" content="https://raamvz.github.io/AVR-Coder/arduino-ide-dlya-avr.html"/>
+<meta content="https://raamvz.github.io/AVR-Coder/assets/social-preview.png" property="og:image"/>
+<meta content="1200" property="og:image:width"/>
+<meta content="630" property="og:image:height"/>
+<meta name="twitter:card" content="summary_large_image"/>
+<meta name="twitter:title" content="Arduino IDE для AVR: Uno, Nano, Mega и ATmega328P | AVR Coder"/>
+<meta name="twitter:description" content="Среда для Arduino AVR на Windows: AVR Coder собирает скетчи Arduino C++ в Intel HEX, прошивает через AVRDUDE, поддерживает Uno, Nano, Mega 2560, Leonardo и другие платы."/>
+<meta name="twitter:image" content="https://raamvz.github.io/AVR-Coder/assets/social-preview.png"/>
+<link rel="icon" href="assets/favicon.ico?v=117-transparent" type="image/x-icon">
+<link rel="apple-touch-icon" href="assets/avrcoder-icon.png?v=117-cutout">
+<link href="style.css?v=seo-pages-1" rel="stylesheet"/>
+<script defer src="site-config.js?v=v1.1.5"></script>
+<script defer src="download-zip.js?v=seo-pages-1"></script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Главная","item":"https://raamvz.github.io/AVR-Coder/ru.html"},{"@type":"ListItem","position":2,"name":"Arduino IDE для AVR","item":"https://raamvz.github.io/AVR-Coder/arduino-ide-dlya-avr.html"}]}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","headline":"Arduino IDE для AVR: Uno, Nano, Mega и ATmega328P | AVR Coder","description":"Среда для Arduino AVR на Windows: AVR Coder собирает скетчи Arduino C++ в Intel HEX, прошивает через AVRDUDE, поддерживает Uno, Nano, Mega 2560, Leonardo и другие платы.","inLanguage":"ru","mainEntityOfPage":"https://raamvz.github.io/AVR-Coder/arduino-ide-dlya-avr.html","datePublished":"2026-12-27","dateModified":"2026-12-27","author":{"@type":"Organization","name":"RAAMVZ","url":"https://github.com/RAAMVZ"},"publisher":{"@type":"Organization","name":"RAAMVZ","url":"https://github.com/RAAMVZ"},"image":"https://raamvz.github.io/AVR-Coder/assets/social-preview.png"}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Какие платы AVR поддерживаются?","acceptedAnswer":{"@type":"Answer","text":"Платы из официального пакета Arduino AVR Boards: Arduino UNO, Nano, Mega 2560, Leonardo, Micro, Pro Mini и другие. Для Nano доступен выбор процессора, включая ATmega328P (Old Bootloader)."}},{"@type":"Question","name":"Как собирается прошивка?","acceptedAnswer":{"@type":"Answer","text":"AVR Coder читает boards.txt и platform.txt, подбирает библиотеки и запускает AVR-GCC напрямую. ELF и Intel HEX создаются через AVR-GCC и avr-objcopy, запись и верификацию выполняет AVRDUDE."}},{"@type":"Question","name":"Нужен ли Arduino CLI?","acceptedAnswer":{"@type":"Answer","text":"Нет. Компоненты устанавливаются собственным установщиком AVR Coder из официального индекса Arduino с проверкой SHA-256, а сборка идёт собственным движком."}},{"@type":"Question","name":"Что происходит с .ino при импорте?","acceptedAnswer":{"@type":"Answer","text":"Импортированный скетч Arduino сохраняется в новом проекте как .cpp и проходит стандартную обработку скетчей Arduino. Оригинальная папка Arduino IDE не изменяется."}},{"@type":"Question","name":"Можно ли прошить готовый HEX?","acceptedAnswer":{"@type":"Answer","text":"Да, в разделе «Прошивка» → «Файл .hex». HEX должен быть собран под выбранную плату и загрузчик."}},{"@type":"Question","name":"Почему Nano не прошивается?","acceptedAnswer":{"@type":"Answer","text":"У старых плат Nano другой загрузчик. Откройте настройки платы клавишей F4 и выберите процессор ATmega328P (Old Bootloader), затем повторите загрузку."}}]}</script>
+</head>
+<body id="top">
+<div aria-hidden="true" class="ambient ambient-a"></div><div aria-hidden="true" class="ambient ambient-b"></div>
+<header class="site-header docs-header"><div class="container header-inner">
+<a aria-label="ESP32 Coder" class="brand-partner" href="https://raamvz.github.io/ESP32-Coder/"><img alt="ESP32 Coder" decoding="async" height="538" src="assets/esp32coder-logo.png" width="1881"/></a><a aria-label="Pico Coder" class="brand-partner" href="https://raamvz.github.io/Pico-Coder/"><img alt="Pico Coder" decoding="async" height="538" src="assets/picocoder-logo-black.png" width="1881"/></a><a aria-label="AVR Coder" aria-current="page" class="brand is-current" href="ru.html"><img alt="AVR Coder" class="brand-logo-full" height="538" src="assets/avrcoder-logo-black.png" width="1641"/></a>
+<nav aria-label="Навигация" class="main-nav docs-top-nav"><a href="ru.html">Главная</a><a href="docs-ru.html">Документация</a><a href="ru.html#articles">Статьи</a></nav>
+<a class="nav-download" href="https://github.com/RAAMVZ/AVR-Coder/releases/latest" data-download-zip="">Скачать ↗</a>
+</div></header>
+<main class="docs-page seo-page">
+<section class="container docs-hero">
+<div class="docs-breadcrumb"><a href="ru.html">Главная</a><span>/</span><span>Arduino IDE для AVR</span></div>
+<div class="eyebrow">ARDUINO IDE ДЛЯ AVR</div>
+<h1>Arduino IDE для AVR: <em>Uno, Nano, Mega и ATmega328P</em></h1>
+<p>AVR Coder — специализированная среда для плат Arduino AVR. Собственный движок на AVR-GCC, сборка Intel HEX и ELF, прошивка через AVRDUDE, импорт Arduino IDE и PlatformIO — в одном приложении для Windows.</p>
+<div class="seo-hero-actions"><a class="btn btn-primary" href="https://github.com/RAAMVZ/AVR-Coder/releases/latest" data-download-zip="">Скачать для Windows</a><a class="btn btn-subtle" href="docs-ru.html">Документация ↗</a></div>
+<ul class="seo-hero-facts" aria-label="Коротко о главном"><li>Arduino AVR Boards</li><li>AVR-GCC · avr-objcopy · AVRDUDE</li><li>Intel HEX и ELF</li><li>Импорт Arduino IDE и PlatformIO</li></ul>
+</section>
+<div class="container docs-layout">
+<aside class="docs-sidebar">
+<div class="docs-sidebar-title">СОДЕРЖАНИЕ</div>
+<a href="#what">01 · Что это</a>
+<a href="#boards">02 · Платы</a>
+<a href="#engine">03 · Движок сборки</a>
+<a href="#import">04 · Импорт</a>
+<a href="#hex">05 · Прошивка HEX</a>
+<a href="#limits">06 · Ограничения</a>
+<a href="#faq">07 · Частые вопросы</a>
+<div class="docs-sidebar-title seo-sidebar-title">ДРУГИЕ ТЕМЫ</div>
+<a href="arduino-ide-na-russkom.html">Arduino IDE на русском</a>
+<a href="arduino-uno-ide.html">Arduino Uno IDE</a>
+<a href="arduino-ide-dlya-shkol.html">Arduino IDE для школ</a>
+<a href="trema-ide-avr.html">Trema IDE или AVR Coder</a>
+</aside>
+<div class="docs-body">
+<section class="docs-section" id="what"><div class="docs-step">01 / ОБЗОР</div><h2>Что такое AVR Coder</h2>
+<p><strong>AVR Coder</strong> — среда разработки для официального пакета Arduino AVR Boards на базе редактора и собственного движка сборки. Она работает с платами на AVR: Arduino UNO, Nano, Mega 2560, Leonardo, Micro, Pro Mini и другими.</p>
+<p>Проекты, настройки и компоненты хранятся в каталоге AVR Coder. Компоненты загружаются из официального индекса Arduino (<code>package_index.json</code>) с проверкой SHA-256; Arduino CLI не используется и не требуется.</p>
+</section>
+<section class="docs-section" id="boards"><div class="docs-step">02 / ПЛАТЫ</div><h2>Поддерживаемые платы AVR</h2>
+<div class="seo-cards">
+<article class="seo-card"><h3>Arduino UNO</h3><p>Классическая плата на ATmega328P. В AVR Coder есть готовый пример <code>AVR_Demo_Blink</code> для UNO.</p></article>
+<article class="seo-card"><h3>Arduino Nano</h3><p>Выберите процессор в настройках платы (F4). Для старых клонов доступен вариант <strong>ATmega328P (Old Bootloader)</strong>.</p></article>
+<article class="seo-card"><h3>Arduino Mega 2560</h3><p>Большие проекты с множеством выводов. Профиль платы и параметры берутся из Arduino AVR Boards.</p></article>
+<article class="seo-card"><h3>Leonardo, Micro, Pro Mini</h3><p>Другие платы пакета Arduino AVR Boards. Для плат с USB-загрузчиком выполняется сброс на 1200 бод.</p></article>
+</div>
+<p>Доступные платы и параметры зависят от установленной версии пакета Arduino AVR Boards.</p>
+</section>
+<section class="docs-section" id="engine"><div class="docs-step">03 / ДВИЖОК</div><h2>Как AVR Coder собирает прошивку</h2>
+<p>Движок AVR Coder читает <code>boards.txt</code> и <code>platform.txt</code>, подбирает библиотеки и запускает AVR-GCC напрямую.</p>
+<ol>
+<li>Скетч подготавливается с помощью Arduino Ctags.</li>
+<li>Исходники компилируются параллельно; объектные файлы повторно используются, если исходники, заголовки и параметры платы не изменились.</li>
+<li>AVR-GCC и avr-objcopy создают ELF и Intel HEX в папке <code>\build</code> проекта.</li>
+<li>AVRDUDE записывает прошивку и выполняет верификацию по выбранному COM-порту.</li>
+</ol>
+<div class="docs-action-grid"><div><strong>Проверить</strong><p>Проверка компиляции проекта без прошивки.</p></div><div><strong>Собрать</strong><p>Компиляция и сохранение Intel HEX и ELF в папке build.</p></div><div><strong>Загрузить</strong><p>Сборка и запись прошивки в плату через AVRDUDE.</p></div></div>
+</section>
+<section class="docs-section" id="import"><div class="docs-step">04 / ИМПОРТ ARDUINO IDE И PLATFORMIO</div><h2>Как перенести проект из Arduino IDE или PlatformIO</h2>
+<p><strong>Arduino IDE:</strong> нажмите «Открыть» → «Импорт проекта Arduino IDE», выберите папку скетча с файлом <code>.ino</code>. Новый проект появится в <code>\AVR Coder\Projects</code>; импортированный скетч сохраняется как <code>.cpp</code> и проходит стандартную обработку скетчей Arduino.</p>
+<p><strong>PlatformIO:</strong> выберите корневую папку проекта с <code>platformio.ini</code>. Импорт переносит исходники и распознаёт распространённые платы Arduino AVR; пользовательские <code>build_flags</code> выводятся в отчёте импорта. Вместо <code>platformio.ini</code> создаётся <code>avrcoder.ini</code>.</p>
+<p>Библиотеки проекта хранятся в <code>\libs</code>. После первой успешной сборки AVR Coder оставляет только используемые библиотеки и их зависимости.</p>
+</section>
+<section class="docs-section" id="hex"><div class="docs-step">05 / ГОТОВЫЙ HEX</div><h2>Прошивка готового Intel HEX</h2>
+<p>AVR Coder может прошить готовый файл <code>.hex</code> без исходного кода. Это удобно для тиражирования прошивки или восстановления платы.</p>
+<ol>
+<li>Откройте переключатель прошивки и выберите <strong>«Файл .hex»</strong>.</li>
+<li>Выберите плату и загрузчик, под которые собран HEX.</li>
+<li>Укажите Intel HEX, например <code>\AVR Coder\Projects\AVR_Demo_Blink\build\AVR_Demo_Blink-uno.hex</code>.</li>
+<li>Выберите COM-порт и нажмите «Загрузить». AVRDUDE запишет и проверит прошивку.</li>
+</ol>
+<div class="docs-note">HEX должен быть собран под микроконтроллер и загрузчик выбранной платы. Для Nano с Old Bootloader выберите соответствующий процессор в настройках платы.</div>
+</section>
+<section class="docs-section" id="limits"><div class="docs-step">06 / ОГРАНИЧЕНИЯ</div><h2>Когда AVR Coder не подойдёт</h2>
+<ul>
+<li>Нужны платы ESP32, RP2040/RP2350, STM32 или другие семейства — используйте профильные среды RAAMVZ или универсальную <a href="trema-ide-avr.html">Trema IDE</a>.</li>
+<li>Нужны Linux или macOS — AVR Coder доступен только для Windows.</li>
+<li>Нужны MicroPython или Rust — эти режимы есть в ESP32 Coder и Pico Coder, но не в AVR Coder.</li>
+<li>Требуется реестр российского ПО или лицензии для организации — смотрите Trema IDE.</li>
+</ul>
+</section>
+<section class="docs-section" id="faq"><div class="docs-step">07 / ВОПРОСЫ И ОТВЕТЫ</div><h2>Частые вопросы</h2>
+<details><summary>Какие платы AVR поддерживаются?</summary><p>Платы из официального пакета Arduino AVR Boards: Arduino UNO, Nano, Mega 2560, Leonardo, Micro, Pro Mini и другие. Для Nano доступен выбор процессора, включая ATmega328P (Old Bootloader).</p></details>
+<details><summary>Как собирается прошивка?</summary><p>AVR Coder читает boards.txt и platform.txt, подбирает библиотеки и запускает AVR-GCC напрямую. ELF и Intel HEX создаются через AVR-GCC и avr-objcopy, запись и верификацию выполняет AVRDUDE.</p></details>
+<details><summary>Нужен ли Arduino CLI?</summary><p>Нет. Компоненты устанавливаются собственным установщиком AVR Coder из официального индекса Arduino с проверкой SHA-256, а сборка идёт собственным движком.</p></details>
+<details><summary>Что происходит с .ino при импорте?</summary><p>Импортированный скетч Arduino сохраняется в новом проекте как .cpp и проходит стандартную обработку скетчей Arduino. Оригинальная папка Arduino IDE не изменяется.</p></details>
+<details><summary>Можно ли прошить готовый HEX?</summary><p>Да, в разделе «Прошивка» → «Файл .hex». HEX должен быть собран под выбранную плату и загрузчик.</p></details>
+<details><summary>Почему Nano не прошивается?</summary><p>У старых плат Nano другой загрузчик. Откройте настройки платы клавишей F4 и выберите процессор ATmega328P (Old Bootloader), затем повторите загрузку.</p></details>
+</section>
+<section class="docs-section" id="related"><div class="docs-step">ЧИТАЙТЕ ТАКЖЕ</div><h2>Другие материалы по теме</h2><div class="seo-related"><a href="arduino-ide-na-russkom.html"><span>ARDUINO IDE НА РУССКОМ</span><strong>Arduino IDE на русском</strong></a><a href="arduino-uno-ide.html"><span>ARDUINO UNO IDE</span><strong>Arduino Uno IDE</strong></a><a href="arduino-ide-dlya-shkol.html"><span>ДЛЯ ШКОЛ И КРУЖКОВ</span><strong>Arduino IDE для школ</strong></a><a href="trema-ide-avr.html"><span>СРАВНЕНИЕ</span><strong>Trema IDE или AVR Coder</strong></a></div></section>
+<section class="seo-cta" id="download-cta"><h2>Попробуйте AVR Coder</h2><p>AVR Coder — бесплатное приложение для Windows x64. Рекомендуем скачивать ZIP-архив с папкой AVR Coder.</p><div class="seo-hero-actions"><a class="btn btn-primary" href="https://github.com/RAAMVZ/AVR-Coder/releases/latest" data-download-zip="">Скачать для Windows</a><a class="btn btn-subtle" href="docs-ru.html">Открыть документацию ↗</a></div></section>
+
+</div>
+</div>
+</main>
+<footer class="site-footer"><div class="container footer-inner"><a class="footer-brand" href="ru.html"><img alt="AVR Coder" class="footer-brand-logo" height="512" src="assets/avrcoder-icon.png?v=117-cutout" width="512"/></a><div class="footer-copy"><p>AVR Coder — сфокусированная среда разработки для Arduino AVR</p><p class="docs-footer-meta">AVR Coder · статьи</p></div><div class="footer-links"><a href="ru.html">Главная</a><a href="docs-ru.html">Документация</a><a href="ru.html#articles">Статьи</a><a href="https://github.com/RAAMVZ/AVR-Coder">GitHub</a><a href="#top">Наверх ↑</a></div></div></footer>
+<span id="site-total-visits" class="site-total-visits" data-counter-locale="ru" aria-label="Всего посещений сайта"></span>
+<script defer src="visit-counter.js?v=abacus1"></script>
+</body></html>
