@@ -1,0 +1,17 @@
+{
+    "schema_version":  1,
+    "verified":  true,
+    "release_tag":  "v1.1.5",
+    "audit_session_utc":  "2026-12-27T13:00:18Z",
+    "audit_session_id":  "dff36a80073b4a12a803c8652cab7358",
+    "verification_completed_utc":  "2026-12-27T14:05:21Z",
+    "filename":  "avrcoder.exe",
+    "sha256":  "4772921efa1f25fd6bead3901d2fb31edf72c82eea83fe38e7e3ae58930e2517",
+    "zip_filename":  "AVR-Coder-1.1.5.zip",
+    "zip_sha256":  "43f10b1bbc266c404397f8290aa708fc626b2d7844bf820ea7ecc662412aee37",
+    "workflow":  "RAAMVZ/AVR-Coder/.github/workflows/avr-coder-release-attestation.yml",
+    "workflow_run_url":  "https://github.com/RAAMVZ/AVR-Coder/actions/runs/52118410765",
+    "bundle_url":  "https://github.com/RAAMVZ/AVR-Coder/releases/download/v1.1.5/AVR-Coder-v1.1.5.sigstore.json",
+    "github_release":  "https://github.com/RAAMVZ/AVR-Coder/releases/tag/v1.1.5",
+    "scope":  "Released EXE and ZIP file digests; not a GitHub source build or malware-free certification."
+}
