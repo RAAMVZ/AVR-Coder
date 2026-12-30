@@ -19,7 +19,7 @@ No VS Code, plugins or Arduino CLI required.<br />
 
 <br />
 
-<img src="docs/assets/interface-light-en-coder-css.png?v=shots-26-12" width="900" alt="AVR Coder main window in the light theme: project tree, code editor and Intel HEX build output" />
+<img src="docs/assets/interface-light-en-coder-css.png?v=shots-2027-1" width="900" alt="AVR Coder main window in the light theme: project tree, code editor and Intel HEX build output" />
 
 </div>
 
@@ -57,8 +57,8 @@ Want to try it right away? Grab a sample project:
 
 <table>
   <tr>
-    <td align="center"><img src="docs/assets/serial-en-coder-css.png?v=shots-26-12" alt="Serial Monitor" /><br /><b>Serial Monitor</b></td>
-    <td align="center"><img src="docs/assets/plotter-en-coder-css.png?v=shots-26-12" alt="Plotter" /><br /><b>Real-time Plotter</b></td>
+    <td align="center"><img src="docs/assets/serial-en-coder-css.png?v=shots-2027-1" alt="Serial Monitor" /><br /><b>Serial Monitor</b></td>
+    <td align="center"><img src="docs/assets/plotter-en-coder-css.png?v=shots-2027-1" alt="Plotter" /><br /><b>Real-time Plotter</b></td>
   </tr>
 </table>
 
@@ -124,6 +124,12 @@ Every release is checked and signed, and the reports are public:
 <summary><b>Do I need Arduino IDE, PlatformIO, VS Code or Arduino CLI?</b></summary>
 
 No. AVR Coder is a standalone Windows app for Arduino C++. Arduino AVR Boards, AVR-GCC, avr-libc, AVRDUDE and Arduino Ctags are installed from its interface.
+</details>
+
+<details>
+<summary><b>Does AVR Coder support MicroPython (beta)?</b></summary>
+
+No. AVR Coder focuses on Arduino C++ for Arduino AVR boards; MicroPython (beta) projects are available in [ESP32 Coder](https://github.com/RAAMVZ/ESP32-Coder) and [Pico Coder](https://github.com/RAAMVZ/Pico-Coder).
 </details>
 
 <details>
