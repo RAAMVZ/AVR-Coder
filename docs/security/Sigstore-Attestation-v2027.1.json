@@ -1,0 +1,17 @@
+{
+    "schema_version":  1,
+    "verified":  true,
+    "release_tag":  "v2027.1",
+    "audit_session_utc":  "2026-12-30T19:34:08Z",
+    "audit_session_id":  "a5e4ac73d81941499008d281444c647e",
+    "verification_completed_utc":  "2026-12-30T19:55:53Z",
+    "filename":  "avrcoder.exe",
+    "sha256":  "cc72d5db4fe954cef6d8f578587c06cf4e31e912507a43b97c5a7ff1ac39e48f",
+    "zip_filename":  "AVR-Coder-2027.1.zip",
+    "zip_sha256":  "02a126be96ad39478a56579fae91cf326e35e88adbf068fb69661f515b61f819",
+    "workflow":  "RAAMVZ/AVR-Coder/.github/workflows/avr-coder-release-attestation.yml",
+    "workflow_run_url":  "https://github.com/RAAMVZ/AVR-Coder/actions/runs/52828039604",
+    "bundle_url":  "https://github.com/RAAMVZ/AVR-Coder/releases/download/v2027.1/AVR-Coder-v2027.1.sigstore.json",
+    "github_release":  "https://github.com/RAAMVZ/AVR-Coder/releases/tag/v2027.1",
+    "scope":  "Released EXE and ZIP file digests; not a GitHub source build or malware-free certification."
+}
