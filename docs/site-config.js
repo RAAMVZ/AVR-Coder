@@ -4,7 +4,7 @@ window.AVR_SITE_CONFIG = Object.freeze({
   repository: 'RAAMVZ/AVR-Coder',
   // Updated by the website publisher after a stable GitHub Release is published.
   // Offline fallback prevents a temporary GitHub API error from hiding the version.
-  publishedVersion: 'v1.1.6'
+  publishedVersion: 'v1.1.7'
 });
 
 /* Resolve the displayed release version from the latest GitHub release.
